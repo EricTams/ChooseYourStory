@@ -94,6 +94,22 @@
     "tower_lookout": {
       "description": "A small sandstone tower room with a deep-set broad arched window, low sill and folded wooden shutters. Stairs enter at left behind a low stone parapet; a plain built-in bench stands at right. The window overlooks the front lawn, iron gate between two sandstone posts, path and treeline.",
       "referenceImage": "data/stories/razzy-the-rogue/_refs/tower-lookout-v1.png"
+    },
+    "service_yard": {
+      "description": "A small cobbled service yard beside the academy kitchen, with a warm sandstone wall and high wooden casement window opening above adult head height. A path leads toward the treeline and garden wall. Keep it sparse: no extra entrances, gates or machinery.",
+      "continuityImage": "data/stories/razzy-the-rogue/someone_in_the_kitchen-v1.webp"
+    },
+    "washhouse": {
+      "description": "Indoor stone washroom with a wooden tub, drying line and a sage door with a low flap.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/washhouse-v2.png"
+    },
+    "shuttered_courtyard": {
+      "description": "Cobbled service courtyard with a stone pump and a sage-shuttered upper window above the washhouse. Two shallow stone steps lead from the cobbles to the washhouse doorstep.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/shuttered-courtyard-v2.png"
+    },
+    "school_dig": {
+      "description": "Shallow excavation in an autumn meadow, with an equipment awning and a lane beyond.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/school-dig-v1.png"
     }
   },
   "items": {
@@ -125,19 +141,29 @@
     "founders_notebook": {
       "description": "A small worn moss-green clothbound notebook with an embossed eight-point compass, cream pages and a russet ribbon bookmark. Contains handwritten accounts and sepia sketches of building the academy, with folded cream school plans tucked inside the back cover.",
       "referenceImage": "data/stories/razzy-the-rogue/_refs/founders-notebook-v1.png"
+    },
+    "seekers_compass": {
+      "description": "An ancient palm-sized brass compass with a green rim and red needle. Points toward nearby concealed finds; Razzy must explore and uncover them.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/seekers-compass-v1.png"
+    },
+    "clockwork_rat": {
+      "description": "Small tin rat with a crooked tail, a winding key, tiny wheels and a squeak.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/clockwork-rat-v1.png"
     }
   },
   "scenes": {
     "meet_razzy": {
       "title": "Ready for the Dig",
-      "text": "Tomorrow is the Grand Archaeological Dig. Razzy has never been on a dig before, and he can hardly wait. What if he finds buried treasure?\nHe has everything ready. “I sure hope they choose me this time!”",
+      "text": "Tomorrow is the Grand Archaeological Dig. Razzy has never been on a dig before.\n“Do you think they’ll pick us this time?” he asks his little wind-up rat. “What if we find buried treasure?”\nHe tucks the rat into his bag and does up the buckle.",
       "location": "dormitory",
       "characters": [
         "razzy"
       ],
-      "items": [],
-      "imageDescription": "Razzy sits on his bed buckling his packed adventure bag, a cleaning brush in its pocket and a small treasure pouch beside it. He looks up eagerly in the morning light.",
-      "image": "data/stories/razzy-the-rogue/meet_razzy-packing.webp",
+      "items": [
+        "clockwork_rat"
+      ],
+      "imageDescription": "On the edge of his bed, Razzy leans over his open pack to talk to the little wind-up rat beside it.",
+      "image": "data/stories/razzy-the-rogue/meet_razzy-packing-v2.webp",
       "choices": [
         {
           "text": "Go to the courtyard.",
@@ -145,7 +171,8 @@
         }
       ],
       "outlineId": "A00",
-      "LLMImageDescription": "Create one children's story illustration using the provided image as the exact reference for Razzy's identity, proportions, outfit and needle-felted wool style. Razzy is a small orange tabby kitten with cream muzzle and paws, plum hood with ears through it, brown jacket, twin sheathed daggers and belt pouch. Show him alone, sitting on the edge of a simple low wooden bed in his academy room, finishing buckling a small packed brown canvas adventure bag resting beside him. His paw rests on the buckle. His face is bright and eager, looking up as he imagines tomorrow's expedition. A small soft cleaning brush peeks from an open side pocket; an empty little treasure pouch lies beside the bag. Keep the composition very simple: Razzy large and clearly readable, bag second, only a softly blurred warm sandstone wall and corner of a window behind, plain muted green blanket on the bed. No other characters, no crowd, no maps, no floor machinery, no extra furnishings or decorative clutter. Warm morning sunlight, earthy muted colors, handmade fuzzy needle-felted wool diorama, cute chibi proportions. Landscape 3:2. No words, labels, captions, speech bubbles or imagined treasure floating in the image. Preserve Razzy's existing design exactly; the story's text will explain his hope of being chosen.\n"
+      "LLMImageDescription": "Edit reference 1, the first book page. Keep the simple sunlit dormitory, olive felt blanket, Razzy sitting on the bed, brown expedition backpack and brush. The bag is open mid-packing. A small grey wind-up toy rat from reference 2 with tiny wheels and brass winding key rests on the blanket right beside the mouth of the pack, facing Razzy. Razzy is leaning in, eyes looking directly DOWN at the little rat, his mouth slightly open with an eager hopeful smile as though privately asking his toy friend a question. One forepaw holds the flap open. Keep the rat a small toy that fits easily inside the bag. Reference 3 fixes his usual plum hood, ears and clothes. The picture should feel intimate; the eye line clearly connects kitten and toy. Landscape needle-felted miniature photograph, same warm morning light, no text or bubbles.\nReference images in order: meet_razzy-packing.webp, _refs/clockwork-rat-v1.png, _refs/razzy-v2-hood-up.png",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/meet_razzy-packing-v2.txt"
     },
     "below_the_noticeboard": {
       "title": "Below the Noticeboard",
@@ -434,7 +461,7 @@
     },
     "worth_keeping": {
       "title": "Clean It Up Later",
-      "text": "The tray catches the foam. Razzy breathes out. At last, it has stopped growing.\n“Too sticky for maps,” says the teacher. “Take your pot with you. You can clean it after kitchen duty.”\nRazzy sighs. Another job to do before he can pack.",
+      "text": "The tray catches the foam. Razzy breathes out. At last, it has stopped growing.\n“Too sticky for maps,” says the teacher. “Take your pot with you. You can clean it after kitchen duty.”\nRazzy sighs. When’s he going to find time to clean that?",
       "location": "potions_classroom",
       "characters": [
         "razzy",
@@ -739,7 +766,7 @@
       "imageDescription": "Razzy holds his equipment-group tag, disappointed; Burrowes gestures warmly from his desk.",
       "choices": [
         {
-          "text": "Pack for morning.",
+          "text": "Head back to the dormitory.",
           "target": "everybody_elses_adventure"
         }
       ],
@@ -920,29 +947,31 @@
       "title": "The Hidden Room",
       "outlineId": "B03",
       "location": "founders_chamber",
-      "text": "“Professor Burrowes was right!”\nFor a moment, Razzy forgets how frightened he was. He found it. He really found it!\nAn old notebook waits in the wall niche. Perhaps its owner knew another way upstairs.",
+      "text": "“Wait till I tell Professor Burrowes!” Razzy whispers. He’d pictured the professor finding this room a hundred times. He’d never pictured himself getting here first.\nA little flash in the dirt at his feet catches his eye. For a second he could swear it moved.",
       "choices": [
         {
-          "text": "Open the notebook.",
-          "target": "a_way_back_up"
+          "text": "Pounce on it!",
+          "target": "a_pawful_of_dust"
+        },
+        {
+          "text": "Dig around it.",
+          "target": "his_first_find"
         }
       ],
-      "imageDescription": "Razzy stands delighted beside the ancient desk. A closed moss-green compass notebook rests in the lower wall niche; he has not touched it yet.",
+      "imageDescription": "Razzy crouches over a patch of loose earth. A speck of brass catches the light between his paws and the empty desk stands against the far wall.",
       "characters": [
         "razzy"
       ],
-      "items": [
-        "founders_notebook"
-      ],
-      "image": "data/stories/razzy-the-rogue/the_founders_room-v2.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_founders_room-v2.txt",
-      "LLMImageDescription": "Edit reference 1 only replace folded sheet in LOWER LEFT wall niche with small closed moss green notebook from reference 2, compass cover facing outward, lying naturally on shelf. Preserve EVERYTHING else including Razzy delighted pose, desk empty, stool, architecture, lighting and camera. No loose paper outside book, no text. Handmade felt landscape."
+      "items": [],
+      "image": "data/stories/razzy-the-rogue/glint_in_the_dust-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/glint_in_the_dust-v2.txt",
+      "LLMImageDescription": "Single wordless landscape 3:2 handmade needle-felted diorama. Ref 1 is the chamber architecture, ref 2 is Razzy, ref 3 his outfit and little brown backpack. Frame from ground level. Razzy crouches ON THE BARE EARTH FLOOR near the center of the room, staring at a single tiny glint of brass almost completely buried in loose brown dirt a paw-length in front of him. A slant of warm daylight catches the little speck. Do not reveal its outline, red needle or dial. Show his feet on the same uninterrupted floor as the speck. Old wooden desk and stool well away in soft focus against back wall, empty. Interesting moment before any digging or jumping. Orange tabby adventurer, hopeful curiosity, tactile wool, no words.\nReference files in order: _refs/founders-chamber-v1.png, _refs/razzy-v2-hood-up.png, up_toward_daylight-v2.webp"
     },
     "a_way_back_up": {
       "title": "The Founder’s Notebook",
       "outlineId": "B04",
       "location": "founders_chamber",
-      "text": "The founder wrote this! There are drawings of the school being built, with plans folded inside the back cover.\nRazzy finds a passage leading to the kitchen cellar. He can get out!\nThen a sketch catches his eye.\n“Is that how they built the gate?”",
+      "text": "The stone comes loose in his paws. Behind it is a book just big enough to fit in the hollow. On the first page the founder has drawn this very room. There’s even a little arrow where the book was hidden.\nRazzy slips the compass into his pocket and unfolds the plan tucked in the back. “That stair comes up in our kitchen!”",
       "choices": [
         {
           "text": "Meanwhile, upstairs…",
@@ -955,7 +984,8 @@
       ],
       "items": [
         "founders_notebook",
-        "founders_plans"
+        "founders_plans",
+        "seekers_compass"
       ],
       "image": "data/stories/razzy-the-rogue/a_way_back_up-v2.webp",
       "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_way_back_up-v2.txt",
@@ -986,9 +1016,9 @@
       "LLMImageDescription": "Edit reference 1 departure scene, retaining two stationary coaches, courtyard, seated pupils and badger carrying equipment toward right coach. Add white weasel from reference 2 in left foreground facing Professor Burrowes. Weasel in burgundy coat charcoal cap narrow brass glasses pink eyes pretends to be a helpful peddler, holding out an ordinary small delivery slip and asking a question. Burrowes turns his attention toward him, attendance notebook partly open in one paw. Badger remains moving toward other carriage behind their conversation. All characters distinct, mole round glasses versus weasel narrow glasses. No Razzy. No readable text. Preserve handmade wool medium and landscape composition. Do not add any floating objects, extra limbs or moving coach. Weasel sly but plausible friendly smile, mole neutral kindly distracted."
     },
     "a_passage_not_on_the_plans": {
-      "title": "Not on the Plans",
+      "title": "Something Rustling",
       "outlineId": "B07",
-      "text": "The steps on the plan lead toward daylight.\nThen Razzy hears a dry rustling from the freshly dug tunnel. It isn’t on the drawing.\n“Is someone in there?”\nHe wants to find the expedition—but perhaps whoever is digging can help him.",
+      "text": "Halfway to the stairs, Razzy hears scales brushing against stone. Something stirs beside his paw. He looks down.",
       "location": "underground_junction",
       "characters": [
         "razzy"
@@ -997,20 +1027,16 @@
         "founders_notebook",
         "founders_plans"
       ],
-      "imageDescription": "Razzy stands between the left stone stairs and the right earth tunnel, holding the folded plans and looking curiously toward the excavation. Neither route has been chosen. Daylight reaches him from the stairs. The right tunnel is a ragged earthen hole with exposed roots, shovel marks, loose spoil and one rough timber support, continuing into darkness instead of ending at masonry. A muddy spade leans beneath the clay drain, blade on the ground.",
+      "imageDescription": "Old passage beside the kitchen stair; the fresh, ragged dirt tunnel opens to the side. Small olive tails at the foot of the stair.",
       "choices": [
         {
-          "text": "Take the stairs.",
-          "target": "up_toward_daylight"
-        },
-        {
-          "text": "Crawl into the tunnel and investigate.",
+          "text": "See what’s there.",
           "target": "why_snakes"
         }
       ],
-      "image": "data/stories/razzy-the-rogue/a_passage_not_on_the_plans-v2.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_passage_not_on_the_plans-v2.txt",
-      "LLMImageDescription": "Edit this felted wool scene. Preserve Razzy EXACTLY, camera, lighting, LEFT stone stairs and compass arch, central masonry pier and round clay drain on far right. Change ONLY the freshly dug RIGHT tunnel: make a rough slapdash dirty hole with asymmetrical ragged earth opening, broken masonry edges, exposed roots, fresh shovel gouges, irregular heaps of dark soil and small clods spilled onto floor. Remove the neatly built stone wall at tunnel's far end, replace with a dark rough earthen continuation disappearing around a slight bend. Replace neat repeated timber frames with ONE simple rough timber support just inside entrance, irregular unplaned wood, structurally plausible. Add ONE dirt-covered spade resting against outer RIGHT edge of entrance below clay drain: blade flat on ground, handle leaning on wall, fully visible. No other tools. Maintain handmade wool visual style, no realistic photo dirt. Fresh excavation must contrast strongly with orderly old stone stairs. No extra passages, captions, or changes to character."
+      "image": "data/stories/razzy-the-rogue/something_rustling-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/something_rustling-v1.txt",
+      "LLMImageDescription": "Wordless 3:2 landscape photograph of a small handmade needle-felted storybook diorama. Warm angled daylight and the same wool textures and model proportions as the references. First reference fixes the junction: daylit stone kitchen stair on LEFT, fresh rough dirt tunnel on RIGHT. Second is the kitten model. Third shows his little brown backpack and this same junction. New shot before he sees the snakes: Razzy in plum hood walks toward the bottom step, pauses and looks down beside his bare paw, listening curiously. One little olive-green pointed tail is barely visible slipping behind a loose stone at the edge of the stair. Keep rest of snake hidden; do not show the toy, which is packed away. Keep normal striped cat tail attached behind him. Compose a quiet landscape with one readable clue.\nReferences in order: _refs/underground-junction-v2.png, _refs/razzy-v2-hood-up.png, up_toward_daylight-v2.webp"
     },
     "up_toward_daylight": {
       "title": "Up Toward Daylight",
@@ -1038,12 +1064,12 @@
     "one_more_page": {
       "title": "One More Page",
       "outlineId": "B06",
-      "text": "Razzy reads about a tower that leaned, a gate lifted by weights, and drains running beneath the classrooms.\nHe keeps turning the pages. He doesn’t notice the hours passing.\nThen he remembers the expedition.\n“Oh! I’d better get back!”",
+      "text": "Razzy reads about the year the tower leaned and everybody’s marbles rolled into the same corner. He’d have loved going to school then. By the time he looks up, the patch of sunlight on the desk is gone.\n“The dig!” He tucks the notebook into his pack.",
       "location": "founders_chamber",
       "imageDescription": "Razzy is absorbed in illustrated notebook pages at the desk, a paw turning the page. The plans are folded inside. Warm light has shifted later in the day.",
       "choices": [
         {
-          "text": "Follow the plans upstairs.",
+          "text": "Head for the kitchen stairs.",
           "target": "a_passage_not_on_the_plans"
         }
       ],
@@ -1065,7 +1091,7 @@
       "imageDescription": "Razzy stands alone beneath the familiar noticeboard, shoulders slumped. The courtyard is empty of pupils, luggage and carriages in late afternoon light.",
       "choices": [
         {
-          "text": "Listen. There are voices at the gate.",
+          "text": "Outside the garden wall…",
           "target": "three_days_to_steal"
         }
       ],
@@ -1080,15 +1106,15 @@
       "LLMImageDescription": "Edit reference 1 courtyard scene into much later lonely aftermath. Keep SAME courtyard noticeboard left, academy doorway compass banner, walls and cobbled ground. Remove prefect, all other pupils, ALL luggage, all coaches. Only Razzy small in wide empty space near noticeboard, shoulders slumped, ears down through plum hood, brown jacket two sheathed daggers. Add his small buckled brown backpack matching reference 2. Both paws hang at sides, face hurt and bewildered, looks toward empty departure space. Late afternoon long shadows, warm light fading. No paper token in hands, no new objects, no text. Handmade wool landscape illustration."
     },
     "three_days_to_steal": {
-      "title": "Three Days",
+      "title": "Three Whole Days",
       "outlineId": "B10",
-      "text": "Razzy recognizes the peddlers and stays behind the gatepost.\n“Every carriage gone,” says the ferret. “Your delivery trick worked.”\n“Kept them looking at me while you checked the gate,” says the weasel. “Now we have three days to empty the vault.”\n“Through the tunnel?”\n“Under the garden wall. Fetch the tools. We’ll be inside before dark.”",
+      "text": "“Three whole days to empty that vault,” says the weasel. “And did you see that professor’s face? He’s probably still looking for my delivery.”\nFrom inside their tunnel the ferret calls, “Did you bring anything that squeaks?”\n“No. Why?”",
       "location": "courtyard_gate",
-      "imageDescription": "Razzy listens concealed behind the inside gate pillar. Outside, the weasel gloats to the grinning ferret holding an empty sack. They have not entered the school.",
+      "imageDescription": "Outside only. Weasel with sack by garden wall; ferret peers into the ragged hole. Razzy cannot see or hear them.",
       "choices": [
         {
-          "text": "Stay hidden.",
-          "target": "alone_with_the_secret"
+          "text": "Look into the tunnel.",
+          "target": "something_moves"
         }
       ],
       "characters": [
@@ -1099,9 +1125,9 @@
       "items": [
         "founders_notebook"
       ],
-      "image": "data/stories/razzy-the-rogue/three_days_to_steal-v1.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/three_days_to_steal-v1.txt",
-      "LLMImageDescription": "Landscape handmade wool story scene. Reference 1 courtyard architecture light and Razzy design; reference 2 white scheming weasel narrow brass glasses burgundy coat charcoal cap pink eyes; reference 3 scrappy ferret rust cap patched green jacket mustard shirt. View from close behind a sandstone gate pillar INSIDE academy. Tiny Razzy mostly concealed at foreground left behind pillar, just one ear and worried eye visible to camera, backpack partly visible. OUTSIDE gate only a few paces away, weasel smugly talks with raised paw, ferret grins clutching empty burlap sack; both look at each other not at Razzy. Afternoon turning dusk. They have NOT entered school. Simple stone perimeter wall autumn trees beyond. Strong readable comic burglars, sneaky not terrifying. No weapons drawn, no text, no new machinery."
+      "image": "data/stories/razzy-the-rogue/three_days_to_steal-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/three_days_to_steal-act-revision-v1.txt",
+      "LLMImageDescription": "Single wordless 3:2 landscape illustration. Match reference 1 white scheming weasel with brass glasses and burgundy coat; reference 2 scrappy black-footed ferret in moss jacket and rust cap. Reference 3 is the academy palette and autumn light. Late afternoon, OUTSIDE the old stone garden wall at the academy; single low ragged hole in a mound of fresh brown earth against the wall. Weasel stands holding empty burlap sack, pleased with himself. Ferret has crawled halfway inside; he peers back from just inside the entrance listening to a strange squeak. Simply stage the pair and hole, mostly earth and stone. Keep what makes the noise just out of sight. Warm fuzzy needle-felted wool miniature, no text.\nReference files in order: weasel-v4-glasses.png, ferret-v2-scrappy.png, courtyard-v2-clean.png"
     },
     "alone_with_the_secret": {
       "title": "Nobody Else Knows",
@@ -1109,7 +1135,12 @@
       "text": "They’re going to rob the school.\nRazzy holds his breath until their footsteps fade. He wishes Burrowes were here. Or the cook. Anyone.\nBut the teachers are miles away, and the burglars will be back with their tools.\nHe knows where the tunnel is. And they don’t know he’s here.",
       "location": "courtyard_gate",
       "imageDescription": "Razzy has withdrawn behind the ivy-covered gate pillar, frightened and thinking. No defensive action has begun; the burglars are out of view.",
-      "choices": [],
+      "choices": [
+        {
+          "text": "Head back to the kitchen.",
+          "target": "supper_for_one"
+        }
+      ],
       "characters": [
         "razzy"
       ],
@@ -1123,21 +1154,25 @@
     "why_snakes": {
       "title": "Snakes!",
       "outlineId": "F09",
-      "text": "“Snakes! Why’d it have to be snakes?”",
+      "text": "“Snakes! Why’d it have to be snakes?”\nHow can I get past them? he thinks.",
       "location": "fresh_excavation",
       "characters": [
         "razzy",
         "tunnel_snakes"
       ],
       "items": [
-        "founders_notebook",
-        "founders_plans"
+        "clockwork_rat",
+        "founders_notebook"
       ],
       "imageDescription": "Just inside the tunnel bend, Razzy makes a startled backward hop with all four paws off the ground and his tail puffed huge. Three small olive-green snakes sit calmly in a shallow earth recess. Light comes from the entrance behind him; nobody touches or attacks anyone.",
       "choices": [
         {
-          "text": "Back to the junction.",
-          "target": "a_passage_not_on_the_plans"
+          "text": "Send the tin rat down the dirt tunnel.",
+          "target": "after_the_rat"
+        },
+        {
+          "text": "Tiptoe past them.",
+          "target": "polite_snake"
         }
       ],
       "image": "data/stories/razzy-the-rogue/why_snakes-v1.webp",
@@ -1187,6 +1222,608 @@
       "image": "data/stories/razzy-the-rogue/suitcase_express-v1.webp",
       "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/suitcase_express-v1.txt",
       "LLMImageDescription": "Use case illustration-story. Reference 1 establishes Razzy and brown leather suitcases on staircase. Reference 2 establishes SAME hall viewed at stair foot and prefect. Create comic alternate aftermath of riding suitcase down stairs: at foot of same green-runner staircase a brown leather suitcase matching reference 1 has sprung OPEN, lying firmly on flat floor, hinge attached and lid open behind. Tiny orange tabby Razzy sits upright in open base nestled in spilled clothes, unhurt stunned embarrassed. A comically ENORMOUS pair of cream old-fashioned bloomers has landed OVER his plum hood: waistband draped on crown, two loose cloth legs flopping beside head, his face visible through one leg opening, orange ears partly visible. Clearly underwear worn on HEAD not body. Brown adventurer jacket belt two SHEATHED daggers and tan rope coil retained. A few socks and shirts scattered on floor, one sock on suitcase rim. Tall hare prefect navy tunic ochre sash stands right looking down in disbelief with paws on hips. Wicker laundry cart intact behind prefect at far right, folded sheets undisturbed; NOT the landing place. Preserve hall staircase curvature kitchen arch sandstone wool textures, crop high machinery away. One suitcase at bottom, second suitcase can remain indistinct higher on staircase. Picture aftermath only, no flying luggage or dangerous collision. Handmade needle felted landscape 3:2, no text. Distinct funny underpants-on-head silhouette, no extra limbs."
+    },
+    "supper_for_one": {
+      "title": "Supper for One",
+      "outlineId": "C01",
+      "location": "kitchen",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "founders_notebook"
+      ],
+      "text": "“I’m starving!” thinks Razzy. He hasn’t eaten since dinner last night, and pancakes would make him feel better. He slips into the kitchen and locks the door.\nAs his pancake cooks, he starts to feel rather pleased with himself. This isn’t so hard. I could totally be the cook!\n“Paws off! Supper isn’t ready!” he calls, sounding just like her.",
+      "imageDescription": "Razzy stands beside a small kitchen stove, holding the handle of a pan containing one pancake and playfully wagging his free paw like the cook. The open window looks onto an empty service yard. Backpack rests on a stool; nobody else is inside.",
+      "choices": [
+        {
+          "text": "A sound outside…",
+          "target": "someone_in_the_kitchen"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/supper_for_one-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/supper_for_one-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. Reference 1 is Razzy, reference 2 the established kitchen materials, sandstone window, wooden worktable and warm handmade look, NOT the action or other characters. A new close view of the cooking corner. ONLY Razzy, no cook, burglar, floating imagined teacher or ghost. Small simple black iron stove at LEFT with ONE shallow black frying pan and ONE plain golden pancake lying flat inside. Razzy stands on the FLOOR beside stove, one paw on pan wooden handle, other paw raised with one felt digit playfully wagging as he imitates the cook; small amused open-mouth smile, entirely unaware of anybody listening. No flipping yet. Wooden preparation table at RIGHT with cream batter bowl and wooden spoon. Open hinged wooden casement window centered at BACK, bottom sill ABOVE Razzy ear tips so he cannot be seen from outside. Low stool under table holds his closed small brown backpack; notebook packed inside. Warm late afternoon fading outside, indoor amber light. Crop other room features out rather than relocating them. No text. Landscape 3:2.",
+      "artEditPromptFiles": [
+        "game/data/stories/razzy-the-rogue/_prompts/supper_for_one-v1-window-edit.txt"
+      ]
+    },
+    "someone_in_the_kitchen": {
+      "title": "Someone in the Kitchen",
+      "outlineId": "C02",
+      "location": "service_yard",
+      "characters": [
+        "ferret",
+        "weasel"
+      ],
+      "items": [],
+      "text": "The ferret has just found the kitchen window when he hears a voice he knows. “The cook! You said everybody left!”\n“Quiet,” whispers the weasel. He leans closer. Inside, Razzy hears every word.",
+      "imageDescription": "In the service yard below the open kitchen window, the ferret clutches his tool sack in alarm. The weasel raises a paw for silence. Warm light spills from the window above their heads; nobody is visible inside.",
+      "choices": [
+        {
+          "text": "Back to Razzy.",
+          "target": "they_believed_him"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/someone_in_the_kitchen-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/someone_in_the_kitchen-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A small cobbled service yard beside the academy kitchen, with a warm sandstone wall and high wooden casement window opening above adult head height. A path leads toward the treeline and garden wall. Keep it sparse: no extra entrances, gates or machinery. Reference 1 provides exact two burglars: white weasel narrow brass glasses pink eyes burgundy coat charcoal cap; ferret dark mask rust cap patched moss green jacket mustard shirt. Do NOT copy gate scene or include Razzy. New close exterior scene below academy KITCHEN window, plain warm sandstone wall, open wooden casement above both adult heads, amber light from inside, cobbled service-yard ground with few autumn leaves. Window opening too high to see people inside. Ferret left holds crumpled brown sack with a single spade handle protruding, startled eyes and mouth; white weasel right holds ONE paw raised for silence, listening intently toward window. Feet on ground. No gate or academy flags, no extra people. Funny worried burglars, not threatening horror. Landscape 3:2."
+    },
+    "they_believed_him": {
+      "title": "They Believed Him",
+      "outlineId": "C03",
+      "location": "kitchen",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "founders_notebook"
+      ],
+      "text": "The peddlers! What are they doing under the kitchen window?\n“I don’t care if the cook’s still here,” the weasel whispers. “I came for what’s in that vault, and I’m staying till I get it.”\nRazzy grips the pan. They’ve come to rob the school. And they think he’s the cook.",
+      "imageDescription": "Razzy stands still beside the stove, ears turned toward the open window, one paw lightly over his mouth as surprise turns into realization. Pan sits flat on stove; pancake unflipped. He remains below the window sill and hidden from outside.",
+      "choices": [
+        {
+          "text": "Throw a pancake at them.",
+          "target": "pancake_attack"
+        },
+        {
+          "text": "Call a professor to supper in the cook’s voice.",
+          "target": "professor_your_supper"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/they_believed_him-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/they_believed_him-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. Use established kitchen cooking-corner scene as final reference when available. Razzy has stopped playacting. His mouth is closed, one cream paw lightly near mouth in surprised realization, other lowered, eyes glance UP toward open window, feet firmly on floor. His head and orange ear tips stay BELOW window sill, no face visible to burglars outside. Pan sits flat on same stove at left with pancake still in it. Same batter bowl and spoon on table at right, backpack on stool. Only Razzy, no other people. Preserve architecture and props, change only pose, camera may crop closer. Warm evening. Landscape 3:2, no text."
+    },
+    "professor_your_supper": {
+      "title": "Calling the Professor",
+      "outlineId": "C04",
+      "location": "kitchen",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "founders_notebook"
+      ],
+      "text": "Razzy turns toward the empty kitchen and calls in the cook’s voice, “Professor! Your supper’s ready!” Then he waits. Please believe me. Please.\nOutside, the ferret whispers, “There’s a teacher here too!” Razzy has to stop himself from answering in his own voice.",
+      "imageDescription": "Razzy stands safely below the kitchen window sill, facing the interior door offscreen as he calls to an imaginary professor. One paw cups his mouth lightly; the other rests on his jacket. There is no adult in the room. Pan and pancake remain on stove.",
+      "choices": [
+        {
+          "text": "Listen to what they do.",
+          "target": "wait_until_they_sleep"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/professor_your_supper-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/professor_your_supper-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. Use established kitchen cooking-corner scene as final reference when available. Only Razzy, no actual cook or professor or imagined adult figures. He stands safely on FLOOR below tall window sill, turned to face room interior offscreen left, one paw loosely cupped beside mouth calling out, other paw rests on jacket, nervous determined expression. Preserve stove at left with pan pancake flat, worktable right bowl spoon and backpack on low stool. Window open behind, nobody visible outside. This is speaking not eating or flipping. All ear tips below sill, body proportions exact. Warm evening, no text or sound waves, 3:2.",
+      "artEditPromptFiles": [
+        "game/data/stories/razzy-the-rogue/_prompts/professor_your_supper-v1-background-edit.txt"
+      ]
+    },
+    "a_face_at_the_window": {
+      "title": "Spotted",
+      "outlineId": "F13",
+      "location": "service_yard",
+      "characters": [
+        "razzy",
+        "ferret",
+        "weasel"
+      ],
+      "items": [],
+      "text": "Razzy climbs onto the stool for a quick look.\nThe ferret looks straight at him.\n“That’s no cook!”\nRazzy drops out of sight, his heart thumping. Now they know who’s really inside.",
+      "imageDescription": "Exterior of the same kitchen window: Razzy’s hooded face and ears just peep over the sill. The ferret points up in delighted surprise; the weasel peers over his glasses. No teacher is visible. The burglars remain on the ground outside.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "they_believed_him"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/a_face_at_the_window-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_face_at_the_window-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A small cobbled service yard beside the academy kitchen, with a warm sandstone wall and high wooden casement window opening above adult head height. A path leads toward the treeline and garden wall. Keep it sparse: no extra entrances, gates or machinery. Reference 1 Razzy, reference 2 burglar identities only. Match service-yard scene as final reference when available: sandstone wall open wooden kitchen casement above adult head height, warm inside light, cobbles. Exterior slightly low angle. Only tiny Razzy FACE and hood ear tips now peeking over bottom sill high up, horrified about making eye contact. His body and stool hidden behind stone wall. Ferret on ground points up grinning in discovery, weasel alongside peers over narrow brass glasses with knowing expression. One sack and spade beside ferret on ground. All three separated by window wall. No falling or injuries, no extra characters. Sunset. 3:2 no text."
+    },
+    "wait_until_they_sleep": {
+      "title": "They’ll Wait",
+      "outlineId": "C05",
+      "location": "service_yard",
+      "characters": [
+        "ferret",
+        "weasel"
+      ],
+      "items": [],
+      "text": "“We’ll come back when they’re asleep,” whispers the weasel. For a long minute Razzy can hear the ferret’s boots scraping on the cobbles. Then it’s quiet.\nHe did it. He wishes there really were a professor upstairs. He’d like someone to tell.",
+      "imageDescription": "The weasel draws the ferret away from the kitchen wall toward the darkening treeline, gripping his jacket sleeve. Ferret looks back nervously at the warm window. They take their tool sack; Razzy stays offscreen inside.",
+      "choices": [
+        {
+          "text": "Finish supper first.",
+          "target": "pancake_for_a_hat"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/wait_until_they_sleep-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/wait_until_they_sleep-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A small cobbled service yard beside the academy kitchen, with a warm sandstone wall and high wooden casement window opening above adult head height. A path leads toward the treeline and garden wall. Keep it sparse: no extra entrances, gates or machinery. Reference 1 burglar identities only. Match service-yard exterior scene as final reference when available. A somewhat wider exterior view, same sandstone kitchen wall and high warm open casement at left. Weasel and ferret now several paces AWAY toward trees at right. Weasel tugs ferret sleeve gently with one paw, nervous ferret looks back toward offscreen kitchen carrying brown tool sack with single spade handle. No Razzy visible. Two adult characters only, full bodies on ground, clear walking poses. Dusk blue shadows starting but warm window light. No gate flags no weapons out. Cartoonish disagreement, no text, 3:2."
+    },
+    "pancake_for_a_hat": {
+      "title": "Supper at Last",
+      "outlineId": "C06",
+      "location": "kitchen",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "founders_notebook"
+      ],
+      "text": "The cook flips pancakes with one paw, so Razzy gives it a try. His pancake sticks to the beam overhead, and he waits underneath with the pan held out. Nothing happens—until he looks away.\nOh, come on. I just wanted dinner. He puts down the empty pan and finds some bread and cheese.",
+      "imageDescription": "Razzy stands on the kitchen floor holding the empty pan away from himself. A single floppy pancake has landed across the top of his plum hood, between the ears and drooping onto one eyebrow. He looks up in embarrassed disbelief. A tiny batter mark remains on a low overhead beam; no second pancake.",
+      "choices": [
+        {
+          "text": "Clear the supper plate.",
+          "target": "the_paste_pot"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/pancake_for_a_hat-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/pancake_for_a_hat-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. Use established kitchen cooking-corner image as final reference when available. Single comic AFTERMATH only. Razzy stands on floor center looking upward cross-eyed at ONE soft golden pancake flopped over crown of plum hood BETWEEN ears, edge droops over one eyebrow; face still clearly visible. Both orange ears remain visible through hood holes. One paw holds EMPTY black pan with wooden handle away from face at waist height, other paw hangs baffled. Pan no longer on stove. No flames, no flying batter, no second pancake on beam or in pan. Slight wider angle to show underside of low timber ceiling beam with just a tiny batter smear. Same sandstone open window behind above his head, worktable right with cream batter bowl and spoon, backpack on low stool. No other characters, no weapons drawn. Warm light, handmade needle felt slapstick. Landscape 3:2 no text. Keep the same tight kitchen corner; do not invent extra doors, stairs, shelves, crates or a serving lift in the background. Simple sandstone wall only around high window."
+    },
+    "the_brass_needle": {
+      "title": "Which Way?",
+      "text": "Razzy turns the compass in his paw. The needle swings right back toward the wall. When he takes a step sideways, it turns to follow the same stone.\nHe puts his ear against the stone and taps. It sounds hollow.",
+      "choices": [
+        {
+          "text": "Look behind the stone.",
+          "target": "a_way_back_up"
+        },
+        {
+          "text": "Listen to the compass.",
+          "target": "dusty_ear"
+        }
+      ],
+      "imageDescription": "Small brass compass with a green rim and one red needle. Flush stone panel just above the desk.",
+      "image": "data/stories/razzy-the-rogue/the_brass_needle-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_brass_needle-act-revision-v1.txt",
+      "LLMImageDescription": "Wordless landscape 3:2 full scene photograph of a handmade needle-felted storybook diorama. Each supplied image is a literal visual model. Reference order: 1 = razzy-v2-hood-up, 2 = founders-chamber-v1, 3 = seekers-compass-v1. Reproduce reference 1 kitten's exact tiny proportions, face, plum hood with ears poking through, brown jacket, adventurer belt. Replicate the chamber's ochre stonework, simple desk and warm light from reference 2. Keep the entire small dial readable in the foreground. Razzy holds the compass level in one paw, red pointer towards a flush stone near the desk, gently taps that stone with his other paw and listens. Notebook and rat hidden. Exactly reproduce reference 3 compass: small shallow OPEN FACED disk with mottled green brass rim, tan face, black cardinal star and one red triangular pointer. No hinge, lid, ring, chain, handle or invented casing. It fits inside the kitten’s paw. No lettering or borders. Single coherent moment.\nReference files in order: razzy-v2-hood-up.png, founders-chamber-v1.png, seekers-compass-v1.png",
+      "items": [
+        "seekers_compass"
+      ]
+    },
+    "dusty_ear": {
+      "title": "A Tick in His Ear",
+      "text": "Perhaps it ticks, like the big clock upstairs. Razzy gives it a little shake. A hundred years of dust trickle straight into his ear.\nIt takes him a good long scratch before he can hear anything again.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "the_brass_needle"
+        }
+      ],
+      "imageDescription": "Razzy scratching one dusty ear, compass safely in the other paw.",
+      "image": "data/stories/razzy-the-rogue/dusty_ear-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/dusty_ear-act-revision-v1.txt",
+      "LLMImageDescription": "Wordless landscape 3:2 full scene photograph of a handmade needle-felted storybook diorama. Each supplied image is a literal visual model. Reference order: 1 = razzy-v2-hood-up, 2 = founders-chamber-v1, 3 = seekers-compass-v1. Reproduce reference 1 kitten's exact tiny proportions, face, plum hood with ears poking through, brown jacket, adventurer belt. Replicate the chamber's ochre stonework, simple desk and warm light from reference 2. Comic retry portrait. Dust in one ear makes him squinch that eye and scratch the itchy ear. In his other paw, held upright at his chest, the little compass face is visible. Notebook and rat hidden. Exactly reproduce reference 3 compass: small shallow OPEN FACED disk with mottled green brass rim, tan face, black cardinal star and one red triangular pointer. No hinge, lid, ring, chain, handle or invented casing. It fits inside the kitten’s paw. No lettering or borders. Single coherent moment.\nReference files in order: razzy-v2-hood-up.png, founders-chamber-v1.png, seekers-compass-v1.png"
+    },
+    "polite_snake": {
+      "title": "After You",
+      "text": "Razzy steps to the left. A snake slips left. He steps to the right. So does the snake. He draws one paw back, very slowly. The snake curls up in the warm spot where it was.\nAt this rate they’ll be here all night.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "why_snakes"
+        }
+      ],
+      "imageDescription": "Razzy balancing on three paws. Small snake comfortably occupying his last pawprint.",
+      "image": "data/stories/razzy-the-rogue/after_you-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/after_you-v1.txt",
+      "LLMImageDescription": "Wordless 3:2 landscape photograph of a small handmade needle-felted storybook diorama. Warm angled daylight and the same wool textures and model proportions as the references. Reference 1 is the exact small orange tabby with plum hood, jacket and brown pack and the exact small harmless olive snakes. Ref 2 establishes the old stone stairs at left and rough dirt side passage at right. Frame a gentle comic impasse at the foot of the stairs. The kitten has tiptoed one step, freezes with one bare paw suspended and looks down: one little olive snake has comfortably coiled up in the dusty pawprint he just vacated. The kitten is awkwardly balancing with a patient, slightly exasperated expression. Other snakes unobtrusive beside the dirt wall. This is a pause, distinct from the startled cat leap in ref 1. No wind-up toy in view.\nReferences in order: why_snakes-v1.webp, something_rustling-v1.webp"
+    },
+    "after_the_rat": {
+      "title": "Off It Goes",
+      "text": "Razzy winds the little key and tosses the rat into the dirt tunnel. At the first squeak the snakes slip after it, one by one.\nHe waits until the last tail disappears. “You can keep it,” he whispers.",
+      "choices": [
+        {
+          "text": "Take the stairs.",
+          "target": "up_toward_daylight"
+        }
+      ],
+      "imageDescription": "Last snake following the toy around the bend. The stair is clear.",
+      "image": "data/stories/razzy-the-rogue/off_it_goes-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/off_it_goes-v1.txt",
+      "LLMImageDescription": "Wordless 3:2 landscape photograph of a small handmade needle-felted storybook diorama. Warm angled daylight and the same wool textures and model proportions as the references. Reference 1 fixes the sunny stone stair at LEFT and fresh rough dirt side tunnel on RIGHT. Reference 2 fixes the three olive snakes and the kitten with the backpack. Reference 3 is a small wind-up toy rat. Low angle at junction, looking obliquely INTO dirt passage on the right, feeling of depth. The small toy rat is ahead of the snakes, rolling AWAY into the tunnel in rear three-quarter view. Three little olive snakes follow head to tail, all moving away from the CLEAR stone stairs and into the dark tunnel after the small toy. Nearest is the last one, its tail just curling across the threshold. Edge of Razzy visible at left, watching from a safe distance, notebook and compass packed. Emphasize the departing last snake and open escape route.\nReferences in order: _refs/underground-junction-v2.png, why_snakes-v1.webp, _refs/clockwork-rat-v1.png"
+    },
+    "something_moves": {
+      "title": "Coming Through",
+      "text": "First comes a little tin rat. Then comes the ferret, overtaking it on all fours. The weasel barely has time to put down the sack before his partner climbs all the way up him.\n“Next time,” says the ferret from the top of his head, “we use a door.”",
+      "choices": [
+        {
+          "text": "Back at school.",
+          "target": "too_much_soap"
+        }
+      ],
+      "imageDescription": "From the courtyard side of the garden wall: ferret clinging to weasel’s head. Rat emerges from hole with small olive snakes behind it.",
+      "image": "data/stories/razzy-the-rogue/something_moves-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/something_moves-act-revision-v1.txt",
+      "LLMImageDescription": "Next instant in the same wool diorama as reference 1 (exact wall, rough hole, costumes and afternoon light). Comic aftermath: terrified ferret has scrambled up and is perched on the white weasel’s shoulders clutching his cap. Their dropped sack lies below. Three small, peaceful olive snakes (reference 2 for snake design only) emerge from the tunnel after a small wind-up toy rat (reference 3 for toy design). The little toy is incidental at their feet. Show both burglars looking down in alarm, still outside school. No kitten. Wordless landscape 3:2 handmade needle-felted illustration.\nReference files in order: three_days_to_steal-corrected.png, why_snakes-v1.webp, clockwork-rat-v1.png"
+    },
+    "too_much_soap": {
+      "title": "Wash Day",
+      "text": "Razzy empties his pack on the washroom floor. Tunnel dirt has got into everything, even his clean socks. He usually uses just a little soap, but these are going to need extra.\nOne more sock and he can go get supper. “Come here, you.”",
+      "choices": [
+        {
+          "text": "Stretch a little farther.",
+          "target": "on_the_wet_rim"
+        }
+      ],
+      "imageDescription": "Soapy water has spilled across the floor beneath Razzy’s hind paws. He leans on the rim and reaches for the striped sock floating just beyond his claws.",
+      "image": "data/stories/razzy-the-rogue/wash_day_setup-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/wash_day_setup-v2.txt",
+      "LLMImageDescription": "Edit reference 1 into the moment just BEFORE the comic slip pictured in reference 2. Keep the same wool diorama room, afternoon light, wooden tub at left with dry laundry basket to its right, sage door, and exact small kitten in plum hood from reference 3. Crucial changes: A broad plainly visible shallow slick of soapy water, with white suds and small bubbles, already spreads across the stone floor from the overflowing tub and under Razzy’s hind paws. Both his hind feet are still under him on that wet floor. He leans toward the tub with one forepaw resting on the near rim and his other forepaw reaching across the water toward ONE small cream sock with green stripes floating just beyond his fingertips. The reach, small gap before contact, and wet footing must be clear in the same shot. His expression is intent on the sock; he hasn’t slipped yet. Soap bar put aside. Full body side view. Single wordless landscape 3:2 illustration.\nReference images in order: wash_day_setup-v1.webp, too_much_soap-act-revision-v1.webp, _refs/razzy-v2-hood-up.png",
+      "location": "washhouse"
+    },
+    "dry_enough": {
+      "title": "Dry Enough",
+      "text": "The sock bumps the far side of the tub and drifts back, cuff first. Razzy slips a claw through the cuff and flops backward into the clean laundry. He feels the front of his jacket. Still dry!\nHe hangs both socks up to drip. Now, what’s for supper?",
+      "choices": [
+        {
+          "text": "Find something to eat.",
+          "target": "supper_for_one"
+        }
+      ],
+      "imageDescription": "Razzy reclines in the basket of dry linen beside the tub, smiling at the dripping sock he rescued.",
+      "image": "data/stories/razzy-the-rogue/dry_enough-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/dry_enough-act-revision-v1.txt",
+      "LLMImageDescription": "The next storybook page after reference 1. Razzy has landed comfortably on his back in the cream laundry inside the wicker basket at the RIGHT of the tub. Natural relaxed seated-reclining kitten, both hind feet and belly clear of water, small pleased smile, looking at the ONE dripping green-striped sock he has just rescued in his forepaw. Jacket still dry. A little of the laundry is squashed beneath him. Camera closer on this quiet moment of relief; edge of overflowing tub at left, same washroom. Reference 2 is his exact character design, reference 3 the room. Same late afternoon warmth and texture. No other figure, words or captions. Landscape handmade needle-felted diorama photograph.\nReference images in order: too_much_soap-act-revision-v1.webp, razzy-v2-hood-up.png, washhouse-v2.png",
+      "location": "washhouse"
+    },
+    "pancake_attack": {
+      "title": "That Didn’t Work",
+      "outlineId": "F13",
+      "text": "“Get out of here!” Razzy flings the pancake through the window, catching the weasel right in the face. Yes! Got him!\nHe expects the burglars to run. Instead, the ferret peels off the pancake and starts eating it, while the weasel reaches for the windowsill. Razzy is still holding the empty pan when their eyes meet.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "they_believed_him"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/pancake_attack-v2.webp",
+      "imageDescription": "[Approved image direction](../../game/data/stories/razzy-the-rogue/pancake_attack-v2.webp): messy weasel climbing the window, ferret eating the pancake, Razzy inside with the empty pan and a startled face. The words supply the throw and reversal; the picture shows the later result.",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/pancake_attack-v2.txt"
+    },
+    "a_brush_for_razzy": {
+      "title": "A Discovery at the Dig",
+      "outlineId": "C07",
+      "text": "“Professor! I found something!” Burrowes kneels beside the excited pupil. A little blue curve peeps out of the dirt, and the other pupils crowd closer to look.\n“Is it treasure?” asks the pupil.\n“Let’s find out. Gently, now.” Burrowes watches more blue appear beneath the brush. “Oh, Razzy will want to see this!”",
+      "choices": [
+        {
+          "text": "Back to Razzy.",
+          "target": "his_own_plan"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/a_brush_for_razzy-act-revision-v1.webp",
+      "imageDescription": "Burrowes and the pupils gather around a mouse brushing blue pottery at the dig. The badger stands beyond them near the awning.",
+      "location": "school_dig",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_brush_for_razzy-act-revision-v1.txt",
+      "LLMImageDescription": "Single wordless 3:2 landscape photograph of a handmade needle-felted wool storybook diorama. Use the supplied character and set references literally, including soft flat felt eyes, costumes, small proportions and the warm miniature lighting. First reference is Professor Burrowes the spectacled mole, second the meadow dig, third the sturdy badger teacher. Mole kneels smiling beside an excited small mouse pupil who has just brushed dirt off one curve of blue pottery, still half buried. Other pupils lean forward; badger in the distance by the equipment. Soft late afternoon. Give the pupil room; all eyes on the shard. No cat.\nReference images in order: burrowes-v1.png, school-dig-v1.png, fieldcraft-teacher-v1.png"
+    },
+    "where_is_razzy": {
+      "title": "Where Is He?",
+      "outlineId": "C10",
+      "text": "“Where’s Razzy?” Burrowes asks the badger. “He should see what we’ve found.”\n“Wasn’t he in your carriage?”\n“No. I thought he was with you.” Burrowes turns to the pupils and asks whether anyone has seen Razzy today. Nobody has. He looks back at the badger. “We have to go back.”\nThe cook takes his brush. “I’ll stay with them. Go.”",
+      "choices": [
+        {
+          "text": "Back in the courtyard.",
+          "target": "washhouse_door"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/where_is_razzy-act-revision-v1.webp",
+      "imageDescription": "Burrowes scans the pupils as the worried badger questions him. The cook takes the brush beside the half-uncovered blue pottery.",
+      "location": "school_dig",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/where_is_razzy-act-revision-v1.txt",
+      "LLMImageDescription": "Single wordless 3:2 landscape photograph of a handmade needle-felted wool storybook diorama. Use the supplied character and set references literally, including soft flat felt eyes, costumes, small proportions and the warm miniature lighting. Reference 1 shows the exact dig, pupils and blue plate they uncovered. Reference 2 is the mole, 3 is the badger, 4 the goose cook. New angle at dusk: badger and Burrowes face one another, the badger has just asked a question and the worried mole scans the pupils for the missing kitten. Goose steps in beside the mouse pupil and takes the excavation brush so the teachers can go. Blue pottery at their feet. Keep composition simple, one worried moment, no kitten.\nReference images in order: a_brush_for_razzy-corrected.png, burrowes-v1.png, fieldcraft-teacher-v1.png, cook-v1.png"
+    },
+    "his_own_plan": {
+      "title": "The Boot Hatch",
+      "text": "It’s dark by the time Razzy hears the ferret whisper, “I can get my head through there.”\nRazzy holds his breath. From outside, that hatch always looked too small for anything bigger than a muddy boot.",
+      "choices": [
+        {
+          "text": "Slam the hatch shut.",
+          "target": "hatch_slam_retry"
+        },
+        {
+          "text": "Slide the paste under his paw.",
+          "target": "a_stuck_boot"
+        }
+      ],
+      "imageDescription": "A black paw in a frayed green cuff feels around under the lifted hatch. Razzy watches with the paste tray on his knees.",
+      "image": "data/stories/razzy-the-rogue/boot_hatch_paw-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/boot_hatch_paw-v1.txt",
+      "LLMImageDescription": "Edit image one, keeping composition, proportions, costumes, lighting and little wall hatch. A single black ferret forepaw and small frayed green cuff (burglar character ref 2) now protrude clearly INTO the kitchen UNDER THE LIFTED FLAP, reaching out above the floor and feeling around blindly. Show connection to opening. Only this one paw and cuff of the burglar visible. Razzy remains kneeling to the left, eyes on the paw, tray of pale lavender paste still held on knees out of reach. No paste touches the paw yet. Door padlocked. Wordless landscape felt storybook photograph.\nReference files in order: his_own_plan-act-revision-v1.webp, _refs/ferret-v2-scrappy.png"
+    },
+    "a_stuck_boot": {
+      "title": "Give Me a Paw",
+      "text": "Razzy slides the tray under the searching paw. The ferret snatches his paw back outside. The tray goes with it.\nHe tries to peel it off with his other paw, then stands on the tray to pull both paws free. “A little help?”\nThe weasel takes him by the collar and drags him, tray and all, to the pump.",
+      "choices": [
+        {
+          "text": "Meanwhile, at the dig…",
+          "target": "where_is_razzy"
+        }
+      ],
+      "imageDescription": "Outside at ground level. Ferret folded up with four paws stuck to lavender paste tray, partner dragging him away. Hatch closed again.",
+      "image": "data/stories/razzy-the-rogue/a_stuck_boot-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_stuck_boot-v2.txt",
+      "LLMImageDescription": "Edit image 1 only in the background: the sage washhouse door behind the characters now has a short flight of stone steps as in image 2. Preserve the exact comic foreground action of the white weasel pulling the green-jacketed ferret away on the tray, all four dark ferret paws still planted in pale lavender paste. Flat cobbles beneath tray and pump. The steps are only under the background door, partly obscured by the ferret. Same time, set and costumes.\nReferences in order: a_stuck_boot-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png",
+      "location": "shuttered_courtyard"
+    },
+    "washhouse_door": {
+      "title": "The Washhouse Door",
+      "text": "“Wait for me. I’ve still got paste between my toes!” But the weasel is already up the steps, trying the washhouse door.\nOn the other side, Razzy hears the latch lift. He still has a tub full of suds.",
+      "choices": [
+        {
+          "text": "Send the suds through the flap.",
+          "target": "soap_regatta"
+        },
+        {
+          "text": "Lean against the door.",
+          "target": "through_the_flap"
+        }
+      ],
+      "imageDescription": "The weasel tries the handle from the dry stone doorstep. The ferret picks paste from his toes on the cobbles below.",
+      "image": "data/stories/razzy-the-rogue/washhouse_door-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/washhouse_door-v2.txt",
+      "LLMImageDescription": "Single 3:2 wordless wool diorama. Exterior setup just BEFORE the choice. Use 1 for exact door, steps and pump, 2 white weasel with brass glasses burgundy coat, 3 scrappy dark-footed ferret in green jacket and rust cap, 4 their specific night lighting and pale lavender paste. Three-quarter SIDE view clearly showing the short flight of dry stone steps and flat ground below. Weasel stands on the little top doorstep and reaches for the closed green door’s handle; low square flap by his feet. He has clean burgundy lapels. Ferret stands lower down on flat courtyard cobbles beside the steps picking lavender fluff off his toes. Soft lamplight. No soapsuds yet, nobody slips yet. Keep feet and stair edges clearly visible.\nReferences in order: _refs/shuttered-courtyard-v2.png, _refs/weasel-v4-glasses.png, _refs/ferret-v2-scrappy.png, a_stuck_boot-act-revision-v1.webp",
+      "location": "shuttered_courtyard"
+    },
+    "through_the_flap": {
+      "title": "Caught by the Tail",
+      "text": "Razzy leans hard against the door. The handle stops turning. Then something catches his tail.\nHe springs for the tub and hangs on. “Let go!” His back paws skid across the wet stone. Then the tub starts sliding too.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "washhouse_door"
+        }
+      ],
+      "imageDescription": "Razzy clings to the tub with both forepaws. The weasel’s white paw reaches through the low flap from outside and holds the tip of his striped tail.",
+      "image": "data/stories/razzy-the-rogue/through_the_flap-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/through_the_flap-v2.txt",
+      "LLMImageDescription": "Wordless landscape 3:2 photograph of a single dramatic moment in a handmade needle-felted children's adventure. Reference 1 is Razzy, reference 2 the washroom, reference 3 the white burglar's fur and burgundy coat cuff only, reference 4 establishes the spill and tub placement. Night. Tight floor-level SIDE VIEW inside the room. At RIGHT, one unmistakable WHITE felt forepaw in a burgundy sleeve reaches INSIDE through the rectangular pet flap at the base of the closed sage-green door. It has caught the CREAM TIP of the kitten’s orange striped tail on the ROOM side of the flap. Show that grip clearly, separate white paw, distinct tail. Between paw and kitten there is ONE CONTINUOUS orange striped tail emerging naturally from his rump, stretched horizontally, no loop or extra tip. At left the small hooded tabby is desperately reaching away from the door, both forepaws clinging over the low wooden tub's rim, hind feet slipping on wet flagstones. He looks back with ears back and frightened eyes. Cool moonlight across floor, warm light on grab and face. His jacket intact. All action inside except burglar remaining outside. Clear simple silhouettes, noninjurious child-friendly peril. No sinister monster, weapons, letters, multiple frames or duplicated characters.\nReference images in order: _refs/razzy-v2-hood-up.png, _refs/washhouse-v2.png, _refs/weasel-v4-glasses.png, wash_day_setup-v2.webp",
+      "location": "washhouse",
+      "characters": [
+        "razzy",
+        "weasel"
+      ]
+    },
+    "soap_regatta": {
+      "title": "Slippery Steps",
+      "text": "Suds spill through the flap. The weasel’s feet shoot out from under him. “Catch me!”\nThe ferret grabs him by the lapels. For a moment they sit together at the foot of the steps. Then the weasel looks down at the two purple pawprints on his coat.",
+      "choices": [
+        {
+          "text": "See what they try next.",
+          "target": "carrying_the_ladder"
+        }
+      ],
+      "imageDescription": "The weasel falls backward above the sudsy steps, feet in the air and glasses askew. Below him, the ferret reaches up with both paste-covered paws.",
+      "image": "data/stories/razzy-the-rogue/washroom_slip-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/washroom_slip-v1.txt",
+      "LLMImageDescription": "A single mid-fall action photograph on the SAME doorstep and at the exact camera angle of the first picture, one beat later. Keep left-right layout and both felt burglars precisely. A frothy sheet of white soap bubbles has just spilled out of the little flap, cascading down the two broad shallow stone steps. White weasel’s feet have shot FORWARD toward the door at the RIGHT; his torso tips sharply BACKWARD to the LEFT, both arms flying, narrow glasses askew, comic wide eyes, he is suspended momentarily above the stair edge. His burgundy coat flares. Ferret on the lower LEFT on flat cobbles reaches up to catch him, lavender paste tufts on both black paws. Capture the fall in progress before they land. Leave empty space under weasel’s back. The existing stone courtyard pump stays on right. No washbasin, no sled, no tub, bowl, bucket or cart. Warm nighttime lamplight, sharp readable silhouettes, wool diorama, 3:2 landscape wordless. Ref 1 setup and composition, ref 2 character, ref 3 ferret, ref 4 permanent architecture.\nReferences in order: washhouse_door-v2.webp, _refs/weasel-v4-glasses.png, _refs/ferret-v2-scrappy.png, _refs/shuttered-courtyard-v2.png",
+      "location": "shuttered_courtyard"
+    },
+    "at_the_shutters": {
+      "title": "At the Shutters",
+      "text": "Razzy pulls the shutters closed just as the ladder bumps the wall. He made it! He’s still catching his breath when he hears the weasel whisper, “It was open a minute ago.”\n“Let me see,” says the ferret. The shutters rattle.",
+      "choices": [
+        {
+          "text": "Throw the shutters open.",
+          "target": "back_in_the_yard"
+        },
+        {
+          "text": "Scare them off with a roar.",
+          "target": "kitten_roar"
+        }
+      ],
+      "imageDescription": "Interior upper landing. Outward-opening shutters closed; glasses and nose just visible. Ladder still outside.",
+      "image": "data/stories/razzy-the-rogue/at_the_shutters-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/at_the_shutters-act-revision-v1.txt",
+      "LLMImageDescription": "Single wordless 3:2 landscape photograph of a handmade needle-felted wool storybook diorama. Use the supplied character and set references literally, including soft flat felt eyes, costumes, small proportions and the warm miniature lighting. INSIDE the upstairs landing, tight shot. First reference is Razzy; 2 establishes the upper pair of sage wooden louvered shutters from the outside; 3 and 4 the weasel with metal spectacles and black-footed ferret. Show the shutters CLOSED, facing the reader from INSIDE at night. Razzy at left listens, ears cocked, eyes on a sliver of brass spectacle rim visible between the slats. A small dark nose just discernible higher up. Keep the burglars otherwise obscured outside. No complete faces inside. No extra props.\nReference images in order: razzy-v2-hood-up.png, shuttered-courtyard-v1.png, weasel-v4-glasses.png, ferret-v2-scrappy.png"
+    },
+    "back_in_the_yard": {
+      "title": "Back in the Courtyard",
+      "text": "“There you go!” says Razzy, and throws the shutters wide. For a moment he and the weasel are nose to nose. Then the ladder tips back.\nFrom the heap of laundry below comes the ferret’s voice. “Are we still waiting for them to fall asleep?”",
+      "choices": [
+        {
+          "text": "Look down into the courtyard.",
+          "target": "one_window_short"
+        }
+      ],
+      "imageDescription": "Wide courtyard view: shutters open, Razzy at window, ladder tipping backward with both burglars aboard over laundry cart. Keep paste tufts and lapel prints. Dialogue comes from the moment after the picture.",
+      "image": "data/stories/razzy-the-rogue/back_in_the_yard-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/back_in_the_yard-v2.txt",
+      "LLMImageDescription": "Edit only the ground floor architecture in the left background of image one. Match the raised green washroom door and short shallow stone steps directly beneath it in reference 2. Preserve the foreground backward-tipping ladder, open upper shutters, Razzy, the two burglars, their lavender marks, wicker laundry cart, night lighting and framing as closely as possible. Single wool diorama.\nReferences in order: back_in_the_yard-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png",
+      "location": "shuttered_courtyard"
+    },
+    "one_window_short": {
+      "title": "One Window Short",
+      "text": "The ferret fishes his cap out of a pair of enormous drawers. Beside him, the weasel picks up his glasses and looks straight at Razzy.\n“Hang on,” he says. “That’s the kitten from the gate.”\nRazzy nearly ducks. Then he remembers who’s in the laundry cart and who’s still got the window. He stays where he is.",
+      "choices": [],
+      "imageDescription": "From the open upper window Razzy sees the two burglars sitting in the laundry cart. The ferret holds his cap tangled in bloomers. The ladder lies on the cobbles.",
+      "image": "data/stories/razzy-the-rogue/one_window_short-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/one_window_short-v2.txt",
+      "LLMImageDescription": "Make one small location continuity correction to image 1: faintly visible green ground-floor door behind characters now has the little flight of stone steps from image 2. Preserve the window foreground, all character expressions and poses, the cap held up in bloomers, purple prints on burgundy coat, cart and grounded ladder. Same composition, nighttime felt diorama.\nReferences in order: one_window_short-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png",
+      "location": "shuttered_courtyard"
+    },
+    "the_paste_pot": {
+      "title": "The Paste Pot",
+      "text": "Razzy finishes his bread and cheese. The courtyard is quiet. When he takes his plate to the sink, there’s the pot he was supposed to scrub.\nHe tries the spoon. Still stuck. What would happen if a burglar put a paw in this stuff? He carries the tray over to the boot hatch.",
+      "location": "kitchen",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "sticky_foam_pot"
+      ],
+      "imageDescription": "Razzy lifts the spoon. The paste pot comes up with it. His supper plate is empty and the evening light is fading.",
+      "choices": [
+        {
+          "text": "Meanwhile, at the dig…",
+          "target": "a_brush_for_razzy"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_paste_pot-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_paste_pot-act-revision-v1.txt",
+      "LLMImageDescription": "One quiet storybook moment in the academy kitchen just after supper. Reference 1 fixes the little orange tabby and his kitchen; reference 2 fixes the terracotta paste pot on a shallow wooden tray, and the wooden spoon stuck in it (use only these props from image 2). Reference 3 is Razzy in his plum hood and jacket. Medium shot: standing beside the kitchen worktable, Razzy lifts the wooden spoon handle in one forepaw. The terracotta pot dangles a little above the tray, held up by the pale lavender paste gripping the spoon. His other paw rests on the table and he looks at the pot with growing interest. Empty supper plate with bread crumbs tucked off to the side. Last evening light through window. No pancake, no other characters, no words. Handmade warm wool diorama photograph, landscape 3:2.\nReference images in order: supper_for_one-v1.webp, worth_keeping-v2.webp, razzy-v2-hood-up.png"
+    },
+    "on_the_wet_rim": {
+      "title": "The Missing Sock",
+      "text": "His back paws skid on the soapy floor. Razzy catches himself on the rim just as the sock bobs up beside him. Already it’s drifting away.\n“Oh, come back!”",
+      "choices": [
+        {
+          "text": "Catch it before it floats away.",
+          "target": "into_the_suds"
+        },
+        {
+          "text": "Wait for it to drift back.",
+          "target": "dry_enough"
+        }
+      ],
+      "imageDescription": "Razzy’s back paws slip wide on the wet rim. He grips the tub with his front paws, staring down at a striped sock in the suds.",
+      "image": "data/stories/razzy-the-rogue/too_much_soap-act-revision-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/too_much_soap-act-revision-v1.txt",
+      "LLMImageDescription": "Edit the first reference, the wash-day scene. The instant Razzy is slipping: his back paws skid apart, his front paws cling to the wooden rim, startled wide eyes looking DOWN at the froth inches below his jacket, whiskers forward, ears pulled sideways, mouth a little open. Readable silly scared-cat splay, all four distinct ordinary limbs; tail attached to rump. Soap spilling over the tub, wet rim; a single damp sock partly visible in suds. Wicker basket of dry linen right beside tub. Preserve specific room, tub, costume and character of references 2 and 3. Landscape needle-felted diorama photograph. No words.\nReference images in order: earlier wash-day illustration, razzy-v2-hood-up.png, washhouse-v2.png",
+      "location": "washhouse"
+    },
+    "hatch_slam_retry": {
+      "title": "Anybody There?",
+      "text": "Razzy slams the flap. The paw slips out just in time. There’s a long silence. Did he scare them off?\nHe puts his ear to the hatch. It creaks open again.\n“It’s the kitten!” the ferret calls over his shoulder.",
+      "location": "kitchen",
+      "characters": [
+        "razzy",
+        "ferret"
+      ],
+      "items": [
+        "sticky_foam_pot"
+      ],
+      "imageDescription": "Razzy lies on the floor almost nose to nose with the ferret. The hatch rests on the ferret’s cap. The paste tray sits unused beside them.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "his_own_plan"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/hatch_slam_retry-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/hatch_slam_retry-v1.txt",
+      "LLMImageDescription": "Illustrate the AFTERMATH of a failed attempt to slam the small boot hatch. Reference 1 is the exact kitchen set. Second reference fixes the scrappy ferret’s head, dark eye mask and rusty red cap. Third is the kitten. Intimate comic profile view at floor level: kitten now lies flat on his belly on the kitchen floor, nose near the hatch to listen. The hinged wooden flap has lifted again and rests lightly on the ferret’s red cap. Ferret has poked ONLY HIS HEAD in from the outside and the two are suddenly looking each other in the eyes, almost nose to nose. Kitten freezes, caught by surprise. Small unused tray of pale lavender paste sits aside on the floor. Warm wool diorama. No paste marks on anyone. No words, landscape.\nReference files in order: boot_hatch_paw-v1.webp, _refs/ferret-v2-scrappy.png, _refs/razzy-v2-hood-up.png"
+    },
+    "a_pawful_of_dust": {
+      "title": "A Pawful of Dust",
+      "text": "Razzy pounces. “Got you!”\nHe lifts one paw, then the other. Just dirt. He was sure he had the right spot. Now the whole patch is pawprints.",
+      "location": "founders_chamber",
+      "characters": [
+        "razzy"
+      ],
+      "imageDescription": "Razzy lifts a dusty paw after his pounce. Loose earth has covered the glint.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "the_founders_room"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/a_pawful_of_dust-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_pawful_of_dust-v2.txt",
+      "LLMImageDescription": "The funny failed pounce immediately after reference 1. Same chamber and same patch of loose dirt in center of floor. Ref 2 exact kitten. Razzy has pounced and landed with both forepaws sunk into the soft EARTH. He lifts one paw to peek underneath. His two pawprints and a small avalanche of loose crumbs have covered the shiny speck completely. Dirt speckles his nose and whiskers. He looks down in bewilderment. Kitten is on ground, desk distant in background, keep the hidden object fully invisible. Natural cat pose, one tail, warm light and wool diorama, single wordless 3:2 landscape.\nReference files in order: glint_in_the_dust-v2.webp, _refs/razzy-v2-hood-up.png"
+    },
+    "his_first_find": {
+      "title": "His First Find",
+      "text": "Razzy scrapes away the dirt, a little at a time. First a brass rim, then a little red needle. A compass!\nThe needle swings one way, then the other. “Are you trying to find north?” Razzy whispers. “Or are you looking for something else?”",
+      "choices": [
+        {
+          "text": "Pick up the compass.",
+          "target": "the_brass_needle"
+        }
+      ],
+      "imageDescription": "The red needle and brass rim are visible in a shallow hollow Razzy has scraped in the dirt floor.",
+      "image": "data/stories/razzy-the-rogue/his_first_find-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/his_first_find-v2.txt",
+      "LLMImageDescription": "The successful digging outcome after image 1; same patch of EARTH on the chamber FLOOR, crouching kitten with little pack. Image 2 is the literal compass prop design: shallow open-faced brass disk, green patinated rim, tan face, dark compass rose and one red needle. Image 3 kitten model. Intimate low three-quarter camera angle, see kitten crouching on the ground at left gazing down proudly. At right in a shallow scraped-out hollow, he has gently uncovered the palm-sized compass face up, some soil still packed against its rim. One paw next to the small mound of earth he removed. Compass still IN the dirt, not yet picked up. Nothing on a tabletop, floor extends continuously to distant soft-focused wall. Strong readable reveal, simple landscape wool diorama photograph, no letters or text.\nReference files in order: glint_in_the_dust-v2.webp, _refs/seekers-compass-v1.png, _refs/razzy-v2-hood-up.png",
+      "items": [
+        "seekers_compass"
+      ],
+      "location": "founders_chamber",
+      "characters": [
+        "razzy"
+      ]
+    },
+    "into_the_suds": {
+      "title": "In He Goes",
+      "text": "Razzy catches the toe with one claw. For a second he has it. Then the wet wool slips free, his back paws skid, and in he goes.\nHe blinks the water out of his eyes. There’s that sock.",
+      "location": "washhouse",
+      "characters": [
+        "razzy"
+      ],
+      "imageDescription": "Razzy sits dripping in the wooden tub. The striped sock floats just beyond his empty paw.",
+      "image": "data/stories/razzy-the-rogue/into_the_suds-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/into_the_suds-v1.txt",
+      "LLMImageDescription": "New illustrated retry page immediately after scene in reference 1. Same late afternoon washroom, low wooden tub, green washroom door, full wicker basket of dry linen to tub's right. Ref 2 establishes white sock with sage stripes; ref 3 establishes kitten. One clear wordless comic AFTERMATH. Razzy has just fallen in. He is sitting upright INSIDE the low wooden washing tub, his little hooded head and wet shoulders sticking well above the sudsy water. His plum hood is soggy, orange ears poke out normally; brown jacket is dripping. He looks down in damp disbelief at the ONE small cream sock with two sage stripes still floating just beyond his empty forepaw near the opposite rim INSIDE the tub. Let the reader clearly see the sock and follow his eyeline. A few bubbles cling to his whiskers. No midair pose, no flying objects or extra characters. Compose as a warm photographed needle-felted miniature, landscape 3:2, anatomically clear. No labels or lettering.\nReference images in order: too_much_soap-act-revision-v1.webp, dry_enough-act-revision-v1.webp, _refs/razzy-v2-hood-up.png",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "on_the_wet_rim"
+        }
+      ]
+    },
+    "carrying_the_ladder": {
+      "title": "An Open Window",
+      "text": "“Watch your step,” mutters the ferret. “I’m not catching you again.”\n“Shh. That upstairs window’s still open.”\nRazzy hears them from the washroom. The window on the landing! Can he get there first?",
+      "choices": [
+        {
+          "text": "Race upstairs.",
+          "target": "at_the_shutters"
+        }
+      ],
+      "location": "shuttered_courtyard",
+      "characters": [
+        "weasel",
+        "ferret"
+      ],
+      "imageDescription": "The weasel and ferret carry one wooden ladder across the cobbles. The weasel looks up at the open shutters while the ferret watches his footing. Paste still marks the ferret’s paws and the weasel’s lapels.",
+      "image": "data/stories/razzy-the-rogue/carrying_the_ladder-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/carrying_the_ladder-v1.txt",
+      "LLMImageDescription": "New single wordless 3:2 landscape needle-felted story illustration, several minutes BEFORE the ladder gag shown in ref 1. The ladder is still horizontal, both burglars WALKING on flat cobbles carrying one long wooden ladder together, each carrying one end at waist height. Clear sturdy parallel wooden rails and simple rungs, no one climbing. Ref 1 is for the ladder design, costumes and night lighting only; ref 2 fixes the academy service court, sage door above short steps, pump, and the open upstairs shutters. Ref 3 white weasel with brass glasses, charcoal cap, burgundy coat now visibly marked with two pale lavender pawprints on lapels. Ref 4 black-footed ferret with lavender paste tufts still on his paws, dark eye mask, rust cap, scruffy green jacket. Side view walking toward the washhouse; weasel in front looks up hopefully at the open upstairs window; ferret following watches where he puts his feet, wary of the lingering suds on the steps. Readable faces, believable grip and weight. No other characters, no swinging ladder or falling, simple warm lamp glow at night, photographed wool diorama.\nReference images in order: back_in_the_yard-v2.webp, _refs/shuttered-courtyard-v2.png, _refs/weasel-v4-glasses.png, _refs/ferret-v2-scrappy.png"
+    },
+    "kitten_roar": {
+      "title": "Razzy’s Biggest Roar",
+      "text": "For all they know, there could be a lion behind these shutters. Razzy takes the deepest breath he can, eases one shutter open, and lets it all out.\n“Meow.”\nThe ferret stops climbing. “Hang on. I know that voice.”",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "at_the_shutters"
+        }
+      ],
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "ferret",
+        "weasel"
+      ],
+      "imageDescription": "Seen from inside the window, Razzy roars into the ferret’s face. The ferret props his chin on his paw at the sill, and the weasel calmly holds the upright ladder.",
+      "image": "data/stories/razzy-the-rogue/kitten_roar-v3.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/kitten_roar-v3.txt",
+      "LLMImageDescription": "Precisely edit the supplied finished storybook illustration. On the dark ferret forepaw resting horizontally on the sill at bottom center remove the entire lavender paw-shaped emblem, all of its dots and center pad. Replace with continuous natural dark brown wool fur matching adjacent paw fur; a single faint uneven streak of dry pale lavender paste can cling to a couple fibers near his cuff. No symbol on ferret. The TWO lavender pawprints on the white weasel’s burgundy coat at right remain exactly as in the original. Keep poses, faces, expression, window, night, lighting, ladder grip and crop identical. Landscape 3:2 wordless felt miniature photograph.\nReference image: kitten_roar-v2.webp"
     }
   }
 }

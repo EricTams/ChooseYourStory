@@ -4,6 +4,10 @@
 
 Design decisions and architecture live in this folder. Follow the [tech stack](tech-stack.md), [game design](design.md), and [story authoring workflow](story-authoring.md). These guidelines apply regardless of editor or assistant.
 
+### Local story preview
+
+The local reader starts Razzy at the authored opening, `meet_razzy`, and includes any local draft changes. The published story includes the first three acts.
+
 ## 1. MUST Requirements
 
 ### 1.1 Simplicity and Clarity
@@ -92,3 +96,7 @@ Use consistent comment prefixes for inline notes you can grep for:
 - `AIDEV-QUESTION:` — open question or uncertainty
 
 Add these when code is complex, important, or might have subtle bugs.
+
+### Development story drafts
+
+`DEVELOPMENT_DRAFTS` in `game/js/game.js` maps Razzy to `game/data/drafts/razzy-act-three.json`. On local URLs, item definitions and scene patches are merged into the base story before reading or starting a fresh phone-edit session. GitHub Pages does not fetch or apply these patches. Existing explicitly saved phone-edit drafts remain user-controlled. For a release, merge reviewed patches into the published story JSON and clear them from the overlay. Missing art uses the normal placeholder with a draft label.

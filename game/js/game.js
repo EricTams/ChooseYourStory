@@ -9,6 +9,22 @@ const COVER_PLACEHOLDER = 'Cover art coming soon';
 const SCENE_PLACEHOLDER = 'Scene art coming soon';
 const LOCAL_DRAFT_PREFIX = 'cyoa-authoring-draft:';
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v');
+const IS_LOCAL_READER = window.location.protocol === 'file:' ||
+  ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname);
+const DEVELOPMENT_DRAFTS = { 'razzy-the-rogue': 'data/drafts/razzy-act-three.json' };
+
+async function loadStoryData(slug) {
+  const story = await fetchJSON(`data/stories/${slug}.json`);
+  const draftPath = IS_LOCAL_READER && DEVELOPMENT_DRAFTS[slug];
+  if (!draftPath) return story;
+  const draft = await fetchJSON(draftPath);
+  Object.assign(story.items, draft.items);
+  Object.assign(story.locations, draft.locations);
+  for (const [id, changes] of Object.entries(draft.scenes)) {
+    story.scenes[id] = { ...story.scenes[id], ...changes };
+  }
+  return story;
+}
 
 async function fetchJSON(url) {
   const requestURL = new URL(url, document.baseURI);
@@ -419,7 +435,7 @@ function renderReader() {
     imageClass: 'scene-image',
     loading: 'eager',
     placeholderClass: 'scene-image-placeholder',
-    placeholderText: SCENE_PLACEHOLDER,
+    placeholderText: IS_LOCAL_READER ? 'Draft — illustration pending' : SCENE_PLACEHOLDER,
   });
   container.appendChild(media);
 
@@ -451,7 +467,7 @@ function navigateTo(sceneId) {
 
 async function startStory(slug) {
   try {
-    currentStory = await fetchJSON(`data/stories/${slug}.json`);
+    currentStory = await loadStoryData(slug);
     currentSceneId = resolveStartScene(currentStory);
     currentView = 'reader';
     isPhoneEditMode = false;
@@ -482,7 +498,7 @@ async function loadStoryForPhoneEdit(slug) {
   if (localStory) {
     currentStory = localStory;
   } else {
-    currentStory = await fetchJSON(`data/stories/${slug}.json`);
+    currentStory = await loadStoryData(slug);
   }
 
   currentSceneId = resolveStartScene(currentStory);

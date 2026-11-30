@@ -1,0 +1,2 @@
+Make one small location continuity correction to image 1: faintly visible green ground-floor door behind characters now has the little flight of stone steps from image 2. Preserve the window foreground, all character expressions and poses, the cap held up in bloomers, purple prints on burgundy coat, cart and grounded ladder. Same composition, nighttime felt diorama.
+References in order: one_window_short-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png

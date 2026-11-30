@@ -8,14 +8,15 @@ Razzy stays downstairs by the serving shaft; the prefect is upstairs. Choices ha
 
 Scene: `meet_razzy`
 
-Tomorrow is the Grand Archaeological Dig. Razzy has never been on a dig before, and he can hardly wait. What if he finds buried treasure?
-He has everything ready. “I sure hope they choose me this time!”
+Tomorrow is the Grand Archaeological Dig. Razzy has never been on a dig before.
+“Do you think they’ll pick us this time?” he asks his little wind-up rat. “What if we find buried treasure?”
+He tucks the rat into his bag and does up the buckle.
 
 - Go to the courtyard. → `below_the_noticeboard`
 
-Illustration: Razzy sits on his bed buckling his packed adventure bag, a cleaning brush in its pocket and a small treasure pouch beside it. He looks up eagerly in the morning light.
+Illustration: On the edge of his bed, Razzy leans over his open pack to talk to the little wind-up rat beside it.
 
-[Art](../../game/data/stories/razzy-the-rogue/meet_razzy-packing.webp)
+[Art](../../game/data/stories/razzy-the-rogue/meet_razzy-packing-v2.webp)
 
 ## A01 — Below the Noticeboard
 
@@ -228,7 +229,7 @@ Scene: `worth_keeping`
 
 The tray catches the foam. Razzy breathes out. At last, it has stopped growing.
 “Too sticky for maps,” says the teacher. “Take your pot with you. You can clean it after kitchen duty.”
-Razzy sighs. Another job to do before he can pack.
+Razzy sighs. When’s he going to find time to clean that?
 
 - Head to kitchen duty. → `runaway_pumpkin`
 
@@ -410,7 +411,7 @@ Scene: `beside_the_luggage`
 Razzy looks down. He wanted to discover something, not carry it.
 “Get some sleep,” says Burrowes. “We leave early.”
 
-- Pack for morning. → `everybody_elses_adventure`
+- Head back to the dormitory. → `everybody_elses_adventure`
 
 Illustration: Razzy holds his equipment-group tag, disappointed; Burrowes gestures warmly from his desk.
 
