@@ -1,6 +1,20 @@
 # Razzy — Act Three after supper
 
-Current local reader script. The kitchen boot hatch opens at courtyard level. Two shallow stone steps lead to the washhouse doorstep. The shutters open outward on the floor above. Carry the ferret’s paste tufts and the weasel’s pawprints into Act Four. The teachers are travelling back when the act ends.
+The kitchen boot hatch opens at courtyard level. Two shallow stone steps lead to the washhouse doorstep. The shutters open outward on the floor above.
+
+### Paste references
+
+| Character | Clean reference and prompt | After contact and prompt |
+|---|---|---|
+| Ferret | [Clean paws](../../game/data/stories/razzy-the-rogue/_refs/ferret-pre-paste-v1.png) · [Prompt](../../game/data/stories/razzy-the-rogue/_refs/ferret-pre-paste-v1-prompt.txt) | [Paste on all four paws](../../game/data/stories/razzy-the-rogue/_refs/ferret-post-paste-v1.png) · [Prompt](../../game/data/stories/razzy-the-rogue/_refs/ferret-post-paste-v1-prompt.txt) |
+| Weasel | [Clean coat](../../game/data/stories/razzy-the-rogue/_refs/weasel-pre-paste-v1.png) · [Prompt](../../game/data/stories/razzy-the-rogue/_refs/weasel-pre-paste-v1-prompt.txt) | [Two smeared lapel prints](../../game/data/stories/razzy-the-rogue/_refs/weasel-post-paste-v1.png) · [Prompt](../../game/data/stories/razzy-the-rogue/_refs/weasel-post-paste-v1-prompt.txt) |
+
+Use the character entries listed on each scene. Add handheld props only when the scene calls for them.
+
+- Both burglars stay clean through the boot hatch choice and its retry.
+- In **Give Me a Paw**, the ferret’s four paws are stuck in the full tray. After washing, he still has small lavender clumps on his fingers and toes. His partner’s coat stays clean through the illustration for **Slippery Steps**, which shows the moment before the catch.
+- From **An Open Window** through Act 4, use both post-paste references. Keep the two uneven prints on the weasel’s lapels and the clumps on the ferret’s paws wherever visible. Layer later mishaps over them.
+- A paw gripping a rung can hide the sticky fingertips. A folded arm can cover a lapel print. Keep the natural pose and match the paste again when those areas come back into view.
 
 ## A Discovery at the Dig
 
@@ -55,9 +69,11 @@ Current local reader script. The kitchen boot hatch opens at courtyard level. Tw
 
 > “Wasn’t he in your carriage?”
 
-> “No. I thought he was with you.” Burrowes turns to the pupils and asks whether anyone has seen Razzy today. Nobody has. He looks back at the badger. “We have to go back.”
+> “No. I thought he was with you.” Burrowes asks the pupils when they last saw Razzy. Nobody’s seen him since yesterday.
 
-> The cook takes his brush. “I’ll stay with them. Go.”
+> “I’m going back to look for him.”
+
+> “Go,” says the cook, taking his brush. “We’ll look after the children.”
 
 **Illustration** Burrowes scans the pupils as the worried badger questions him. The cook takes the brush beside the half-uncovered blue pottery.
 
@@ -148,3 +164,5 @@ Current local reader script. The kitchen boot hatch opens at courtyard level. Tw
 > Razzy nearly ducks. Then he remembers who’s in the laundry cart and who’s still got the window. He stays where he is.
 
 **Illustration** From the open upper window Razzy sees the two burglars sitting in the laundry cart. The ferret holds his cap tangled in bloomers. The ladder lies on the cobbles.
+
+- Keep watch. → `the_empty_cart`

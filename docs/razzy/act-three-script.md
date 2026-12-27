@@ -144,7 +144,7 @@ Act Three opens outside the garden wall. The snakes Razzy lured down the tunnel 
 
 > Razzy finishes his bread and cheese. The courtyard is quiet. When he takes his plate to the sink, there’s the pot he was supposed to scrub.
 
-> He tries the spoon. Still stuck. What would happen if a burglar put a paw in this stuff? He carries the tray over to the boot hatch.
+> “I’ll just put it by the door,” says Razzy. “I can take it out with the trash later.”
 
 **Illustration** Razzy lifts the spoon. The paste pot comes up with it. His supper plate is empty and the evening light is fading.
 

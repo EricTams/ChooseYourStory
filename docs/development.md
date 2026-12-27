@@ -6,7 +6,9 @@ Design decisions and architecture live in this folder. Follow the [tech stack](t
 
 ### Local story preview
 
-The local reader starts Razzy at the authored opening, `meet_razzy`, and includes any local draft changes. The published story includes the first three acts.
+The local reader and GitHub Pages both load all four acts from [the same story file](../game/data/stories/razzy-the-rogue.json). Razzy starts at `meet_razzy`. The [page index](razzy/page-index.md) lists every route.
+
+To start at a particular Razzy scene locally, append `?story=razzy-the-rogue&scene=runaway_pumpkin` to the reader URL, replacing the scene ID as needed. Refreshing this link restarts at that scene. To open Act Four, use `?story=razzy-the-rogue&scene=the_empty_cart`. The plain reader URL opens the library.
 
 ## 1. MUST Requirements
 
@@ -97,6 +99,6 @@ Use consistent comment prefixes for inline notes you can grep for:
 
 Add these when code is complex, important, or might have subtle bugs.
 
-### Development story drafts
+### Story releases
 
-`DEVELOPMENT_DRAFTS` in `game/js/game.js` maps Razzy to `game/data/drafts/razzy-act-three.json`. On local URLs, item definitions and scene patches are merged into the base story before reading or starting a fresh phone-edit session. GitHub Pages does not fetch or apply these patches. Existing explicitly saved phone-edit drafts remain user-controlled. For a release, merge reviewed patches into the published story JSON and clear them from the overlay. Missing art uses the normal placeholder with a draft label.
+Merge reviewed scenes and registry entries into the story JSON before release. Check every route and update the reader version in `game/index.html` so returning readers fetch the new data. Phone edits saved on a device remain separate.

@@ -13,12 +13,20 @@
       "referenceImage": "data/stories/razzy-the-rogue/_refs/burrowes-v1.png"
     },
     "weasel": {
-      "description": "A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt and a closed brown notebook.",
-      "referenceImage": "data/stories/razzy-the-rogue/_refs/weasel-v4-glasses.png"
+      "description": "A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/weasel-pre-paste-v1.png"
+    },
+    "weasel_post_paste": {
+      "description": "A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. Two uneven pale lavender paste prints mark his burgundy lapels where the ferret caught him. The print on his right lapel sits higher. The lower one on his left trails down the coat. His own white paws are clean.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/weasel-post-paste-v1.png"
     },
     "ferret": {
-      "description": "A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender, carrying a crumpled brown sack.",
-      "referenceImage": "data/stories/razzy-the-rogue/_refs/ferret-v2-scrappy.png"
+      "description": "A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/ferret-pre-paste-v1.png"
+    },
+    "ferret_post_paste": {
+      "description": "A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/ferret-post-paste-v1.png"
     },
     "prefect": {
       "description": "A tall adolescent tawny hare with long upright ears, wearing a navy academy tunic, an ochre prefect sash and a small brown belt pouch, with neat clothes and a fussy, self-important posture. He wears short dark brown trousers and plain brown ankle boots.",
@@ -39,6 +47,26 @@
     "tunnel_snakes": {
       "description": "Three small olive-green snakes with cream bellies, simple rounded heads and dark beadlike eyes, depicted in handmade felt. Calm and curious, without exposed fangs. They rest in a shallow earthen recess just inside the fresh tunnel bend.",
       "continuityImage": "data/stories/razzy-the-rogue/why_snakes-v1.webp"
+    },
+    "village_watch": {
+      "description": "The same two village watchmen accompany Burrowes from the village to the academy.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/village-watch-v1.png"
+    },
+    "ferret_post_pumpkin": {
+      "description": "A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/ferret-post-pumpkin-v1.png"
+    },
+    "weasel_post_pumpkin": {
+      "description": "A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/weasel-post-pumpkin-v1.png"
+    },
+    "ferret_post_chandelier": {
+      "description": "A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. One scorched hole in front of his cap.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/ferret-post-chandelier-v1.png"
+    },
+    "weasel_post_chandelier": {
+      "description": "A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. Yellow candle wax on the opposite spectacle rim and cheek.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/weasel-post-chandelier-v1.png"
     }
   },
   "locations": {
@@ -58,7 +86,8 @@
       "description": "A warm sandstone classroom with low wooden workbenches, deep mixing trays and shelves of a few boldly shaped jars. A water cistern feeds a rinse basin beside a broad grated overflow channel at floor level."
     },
     "kitchen": {
-      "description": "A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing."
+      "description": "A warm academy kitchen with a low shelf under flour sacks beside the window and worktable on the left. The pantry door and serving lift are on the back wall. The open cellar doorway is just at the far right edge of the room. The window overlooks the service yard toward the treeline. The lift connects to the upper hall. The ordinary door leads to the entrance hall beneath its landing.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/kitchen-v6.png"
     },
     "burrowes_office": {
       "description": "A welcoming small study with a low wooden desk, ochre lamp, fossils on a shelf, a faded archival drawing pinned to a board and an open brown spectacles case on the desk. A low storage cupboard stands against the sandstone wall. No secret opening is visible."
@@ -110,6 +139,16 @@
     "school_dig": {
       "description": "Shallow excavation in an autumn meadow, with an equipment awning and a lane beyond.",
       "referenceImage": "data/stories/razzy-the-rogue/_refs/school-dig-v1.png"
+    },
+    "watch_station": {
+      "description": "A small village watch station on the road to Thistlewick, with lamplight spilling through the open door."
+    },
+    "hidden_gallery": {
+      "description": "A narrow passage inside the upper hall wall connects the head of the staircase to the portrait corridor. A little light comes through the gaps between stones."
+    },
+    "school_vault": {
+      "description": "The academy’s treasure vault opens onto a ground-floor corridor off the entrance hall. The heavy door has a large keyhole. Shallow shelves hold objects from old digs.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/school-vault-v1.png"
     }
   },
   "items": {
@@ -118,7 +157,8 @@
       "referenceImage": "data/stories/razzy-the-rogue/_refs/burrowes-spectacles-v1.png"
     },
     "rope_snare": {
-      "description": "A soft tan rope with dark red whipping at its end, arranged in a plain running loop. Its length depends on the trap; its materials and markings remain consistent."
+      "description": "A soft tan rope with dark red whipping at its end, arranged in a plain running loop. Its length depends on the trap; its materials and markings remain consistent.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/rope-snare-v2.png"
     },
     "archival_drawing": {
       "description": "A small faded sepia drawing of the academy pinned to a board, showing one outlined missing room. It has no usable underground route map and is distinct from the founder's complete plans discovered later."
@@ -149,6 +189,22 @@
     "clockwork_rat": {
       "description": "Small tin rat with a crooked tail, a winding key, tiny wheels and a squeak.",
       "referenceImage": "data/stories/razzy-the-rogue/_refs/clockwork-rat-v1.png"
+    },
+    "practice_dummy": {
+      "description": "The straw practice dummy from the first rope lesson, with stubby outstretched arms and a squat wooden wheeled base with a hinged towing handle.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/practice-dummy-v1.png"
+    },
+    "burglars_sack": {
+      "description": "The large empty sack the weasel brought to the tunnel. Later the burglars carry it between them, bulging with the contents of the vault.",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/burglars-sack-v1.png"
+    },
+    "silver_ship": {
+      "description": "Palm-sized silver ship, exactly two fine stitched sails and one mast",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/silver-ship-v1.png"
+    },
+    "hall_chandelier": {
+      "description": "One wide dark iron chandelier hoop with gold thistle pennants and short ivory candles",
+      "referenceImage": "data/stories/razzy-the-rogue/_refs/hall-chandelier-v1.png"
     }
   },
   "scenes": {
@@ -503,9 +559,9 @@
         }
       ],
       "outlineId": "A09",
-      "image": "data/stories/razzy-the-rogue/runaway_pumpkin-v3.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/runaway_pumpkin-v3.txt",
-      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. A broad adult white goose with an orange bill and feet, wearing a russet neckerchief, simple brown tunic with rolled sleeves and a flour-colored apron, with a brisk but warm expression. The goose struggles to hold a sack lifted from the food shelf as the dislodged pumpkin bounces toward the cellar stairs. Razzy turns in alarm, with the empty hamper within reach. Neither choice has happened yet. Preserve the established scene composition and character reference designs. No text or labels."
+      "image": "data/stories/razzy-the-rogue/runaway_pumpkin-v9.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/runaway_pumpkin-v9.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA warm academy kitchen with a low shelf under flour sacks beside the window and worktable on the left. The pantry door and serving lift are on the back wall. The open cellar doorway is just at the far right edge of the room. Reference images in order are first Razzy, second the cook, third the kitchen set. Photograph this new scene in that same set. A kitchen mishap frozen at its most exciting moment. One plump orange pumpkin knocked off the shelf bounces toward the right across the left foreground. Its stem points sideways, the pumpkin clearly airborne a few inches above its soft separate shadow. It is still well to the left of Razzy and small enough to fit inside the hamper.\n\nRazzy, matching the first reference image — A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. Center-right he has whipped around mid-step to look down and left at the bouncing pumpkin. Wide-eyed in alarm, two empty front paws up, feet spread apart, tail swept sideways. Just beside him to his right within reach stands an upright EMPTY round wicker hamper, chest high with a wide brim and two small loop handles. He hasn’t grabbed it yet.\n\nThe cook, matching the second reference image — A broad adult white goose with an orange bill and feet, wearing a russet neckerchief, simple brown tunic with rolled sleeves and a flour-colored apron, with a brisk but warm expression. On the left she staggers backwards on one webbed foot with a big tied cream flour sack slipping in her wings as she pulls it off the shelf. Her neck stretches forward and her bill is wide open calling to Razzy. She stands about twice his height.\n\nUse the third reference’s view from inside the kitchen at kitten height. The left shelf now has TWO pumpkins and one empty spot on the low shelf. The right edge of the frame catches just a sliver of the open cellar doorway as in that reference, with the steps out of view below the floor. Keep the room arrangement from reference three, with one practical change to the little serving lift. Its mechanism is inside the shaft, hidden behind the wall. The plaster above the square frame is plain. The wooden serving hatch between the pans is shut, a simple flat wooden shutter concealing the rope and pulley inside the shaft. The two puppets fill the middle of the picture, with a clear path across the floor ahead of the bouncing pumpkin. The lower shelf shows the two remaining pumpkins. Convey motion with the expressive poses alone. Warm light from the left window falls across the clear flagstones toward the right as in the third photo. Charming expressive faces and crisp handmade wool fibers in the foreground, softer background. Landscape 3:2 children’s book illustration."
     },
     "pumpkin_passenger": {
       "title": "Pumpkin Passenger",
@@ -544,9 +600,9 @@
         }
       ],
       "outlineId": "A10",
-      "image": "data/stories/razzy-the-rogue/an_extra_bun-v2.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/an_extra_bun-v2.txt",
-      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. A broad adult white goose with an orange bill and feet, wearing a russet neckerchief, simple brown tunic with rolled sleeves and a flour-colored apron, with a brisk but warm expression. The pumpkin sits caught inside the sideways hamper. The cook offers delighted Razzy a bun; more buns wait on the serving lift behind them. Preserve the established scene composition and character reference designs. No text or labels."
+      "image": "data/stories/razzy-the-rogue/an_extra_bun-v6.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/an_extra_bun-v6.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA warm academy kitchen with a low shelf under flour sacks beside the window and worktable on the left. The pantry door and serving lift are on the back wall. The open cellar doorway is just at the far right edge of the room. Reference images in order are first Razzy, second the cook, third the kitchen set. Photograph this new scene in that same set. Razzy has saved the pumpkin. The camera stays at kitten height. In the lower right foreground, a chest-high round wicker hamper with a thick rim and two little woven loop handles lies tipped over on its side, open end facing left and toward the camera. An orange pumpkin has rolled safely inside and just its stem and round side peek out.\n\nRazzy, matching the first reference image — A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. Near the center of the picture, Razzy beams up at the cook. He stretches up one paw to accept a little oval bread roll with a dusting of flour and two little diagonal cuts in its golden brown crust. Both feet on the ground.\n\nThe cook, matching the second reference image — A broad adult white goose with an orange bill and feet, wearing a russet neckerchief, simple brown tunic with rolled sleeves and a flour-colored apron, with a brisk but warm expression. At the left stands the white goose cook, almost twice his height. She bends her long neck, looking down at him affectionately, offering the bread roll on her outstretched wing. The other wing rests on her apron. She has set the cream sack back on the shelf.\n\nUse the third reference’s view from inside the kitchen at kitten height. The left shelf now has TWO pumpkins and one empty spot on the low shelf. The right edge of the frame catches just a sliver of the open cellar doorway as in that reference, with the steps out of view below the floor. Keep the room arrangement from reference three, with one practical change to the little serving lift. Its mechanism is inside the shaft, hidden behind the wall. The plaster above the square frame is plain. Between the copper pans the serving hatch stands open, with a low wooden tray of golden brown bread rolls in it. The open hatch has one thin tan pull rope hanging straight down INSIDE the shaft, tucked against its right inside edge. The small knot stops at the sill, leaving the whole center of the opening clear. Keep the tipped basket and pumpkin fully in frame. Warm light from the left window falls across the clear flagstones toward the right as in the third photo. Charming expressive faces and crisp handmade wool fibers in the foreground, softer background. Landscape 3:2 children’s book illustration."
     },
     "the_cook_upstairs": {
       "title": "The Cook Upstairs",
@@ -554,7 +610,7 @@
       "location": "kitchen",
       "characters": [
         "razzy",
-        "prefect"
+        "cook"
       ],
       "items": [],
       "imageDescription": "Razzy stands on a stool beside the empty lower serving-lift hatch, listening and considering his trick. The cook disappears into the pantry.",
@@ -569,9 +625,9 @@
         }
       ],
       "outlineId": "A11",
-      "image": "data/stories/razzy-the-rogue/the_cook_upstairs-v1.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_cook_upstairs-v1.txt",
-      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama. A warm academy kitchen with pumpkin crates, a wooden preparation table, pantry door, open cellar stairs and a serving-lift shaft connecting to the upper hall. A window looks over the service yard toward the treeline. The ordinary door leads to the entrance hall beneath its landing. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. A tall adolescent tawny hare with long upright ears, wearing a navy academy tunic, an ochre prefect sash and a small brown belt pouch, with neat clothes and a fussy, self-important posture. He wears short dark brown trousers and plain brown ankle boots. Razzy stands on a stool beside the empty lower serving-lift hatch, listening and considering his trick. The cook disappears into the pantry. Preserve the established scene composition and character reference designs. No text or labels."
+      "image": "data/stories/razzy-the-rogue/the_cook_upstairs-v3.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_cook_upstairs-v3.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA warm academy kitchen with a low shelf under flour sacks beside the window and worktable on the left. The pantry door and serving lift are on the back wall. The open cellar doorway is just at the far right edge of the room. Reference images in order are first Razzy, second the cook, third the kitchen set. Photograph this new scene in that same set. Move the camera closer to the BACK WALL of the kitchen. A little kitten listens to someone upstairs through the dumbwaiter as the cook goes into the pantry. Frame the pantry on the left and the open square serving hatch to its right with their copper pans.\n\nRazzy, matching the first reference image — A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. In the right half, standing with both feet on a sturdy little round wooden stool beside the RIGHT edge of the open serving shaft, his face level with the sill. One ear turned toward the opening, mouth closed, a paw resting thoughtfully under his chin, his eyes looking up into the shaft as a mischievous idea occurs to him. His tail curls behind him, one paw braced lightly on the sill.\n\nThe cook, matching the second reference image — A broad adult white goose with an orange bill and feet, wearing a russet neckerchief, simple brown tunic with rolled sleeves and a flour-colored apron, with a brisk but warm expression. At the left of the serving shaft seen from behind as in the back view in the second reference, walking through the OPEN pantry doorway into a small cupboard room with food jars on shelves. Show her white neck, rust scarf and big apron bow on her back. The pantry door swings to the left.\n\nKeep the room arrangement from reference three, with one practical change to the little serving lift. Its mechanism is inside the shaft, hidden behind the wall. The plaster above the square frame is plain. The open hatch has one thin tan pull rope hanging straight down INSIDE the shaft, tucked against its right inside edge. The small knot stops at the sill, leaving the whole center of the opening clear. The buns and platform have already gone upstairs so the small open shaft is empty and dark. The only two figures visible are the listening kitten and the departing goose. Compose a close view of the back wall only, with the window, worktable and basket outside the frame. The pantry sign reads Pantry as in the kitchen reference. Warm light from the left window falls across the clear flagstones toward the right as in the third photo. Charming expressive faces and crisp handmade wool fibers in the foreground, softer background. Landscape 3:2 children’s book illustration."
     },
     "mind_your_own_buns": {
       "title": "The Second Bun",
@@ -1422,17 +1478,17 @@
     },
     "polite_snake": {
       "title": "After You",
-      "text": "Razzy steps to the left. A snake slips left. He steps to the right. So does the snake. He draws one paw back, very slowly. The snake curls up in the warm spot where it was.\nAt this rate they’ll be here all night.",
+      "text": "Razzy tiptoes past the two snakes curled up by the tunnel. He’s almost at the stairs when he remembers there were three.\nThat’s when he feels a tiny tongue tickle his ankle.",
       "choices": [
         {
           "text": "Try again.",
           "target": "why_snakes"
         }
       ],
-      "imageDescription": "Razzy balancing on three paws. Small snake comfortably occupying his last pawprint.",
-      "image": "data/stories/razzy-the-rogue/after_you-v1.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/after_you-v1.txt",
-      "LLMImageDescription": "Wordless 3:2 landscape photograph of a small handmade needle-felted storybook diorama. Warm angled daylight and the same wool textures and model proportions as the references. Reference 1 is the exact small orange tabby with plum hood, jacket and brown pack and the exact small harmless olive snakes. Ref 2 establishes the old stone stairs at left and rough dirt side passage at right. Frame a gentle comic impasse at the foot of the stairs. The kitten has tiptoed one step, freezes with one bare paw suspended and looks down: one little olive snake has comfortably coiled up in the dusty pawprint he just vacated. The kitten is awkwardly balancing with a patient, slightly exasperated expression. Other snakes unobtrusive beside the dirt wall. This is a pause, distinct from the startled cat leap in ref 1. No wind-up toy in view.\nReferences in order: why_snakes-v1.webp, something_rustling-v1.webp"
+      "imageDescription": "Razzy sprints away from the stairs, looking back in alarm at one small olive-green snake on his heels. The other two snakes stay curled up by the tunnel.",
+      "image": "data/stories/razzy-the-rogue/after_you-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/after_you-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nFresh 3:2 landscape storybook photograph. A funny full-speed chase in the tunnel junction. Low camera, three-quarter view, looking back toward the sunlit stone stairs. In the left foreground the little tabby is SPRINTING away from the stairs toward us and to the left, long running stride on two legs, bent arms pumping, a little trail of dust at his heels. He looks back over his shoulder in wide-eyed, open-mouthed panic, his striped tail puffed up behind him, his little brown backpack bouncing. In hot pursuit, just a paw-length behind his rear foot, ONE very small, perfectly harmless olive-green snake slithers along the floor in an S, head up, looking at him with innocent curiosity. Give both runners clear full silhouettes with a gap between. The other two tiny snakes stay curled together far behind by the rough tunnel mouth on the right, watching. The joke is how scared this kitten is of such a little snake. Warm slanting light, tactile fibers, a single wordless photograph.\n\nReference 1 is Razzy, the orange tabby with the plum hood, brown jacket, tiny belt and sheathed daggers. Reference 2 is for the small rounded olive felt snakes with cream bellies and the kitten's travel outfit, pack and proportions. Use a new running pose this time. Reference 3 establishes the old junction, stone steps at rear left and the rough freshly dug earth tunnel at rear right."
     },
     "after_the_rat": {
       "title": "Off It Goes",
@@ -1525,7 +1581,7 @@
     "where_is_razzy": {
       "title": "Where Is He?",
       "outlineId": "C10",
-      "text": "“Where’s Razzy?” Burrowes asks the badger. “He should see what we’ve found.”\n“Wasn’t he in your carriage?”\n“No. I thought he was with you.” Burrowes turns to the pupils and asks whether anyone has seen Razzy today. Nobody has. He looks back at the badger. “We have to go back.”\nThe cook takes his brush. “I’ll stay with them. Go.”",
+      "text": "“Where’s Razzy?” Burrowes asks the badger. “He should see what we’ve found.”\n“Wasn’t he in your carriage?”\n“No. I thought he was with you.” Burrowes asks the pupils when they last saw Razzy. Nobody’s seen him since yesterday.\n“I’m going back to look for him.”\n“Go,” says the cook, taking his brush. “We’ll look after the children.”",
       "choices": [
         {
           "text": "Back in the courtyard.",
@@ -1554,7 +1610,11 @@
       "imageDescription": "A black paw in a frayed green cuff feels around under the lifted hatch. Razzy watches with the paste tray on his knees.",
       "image": "data/stories/razzy-the-rogue/boot_hatch_paw-v1.webp",
       "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/boot_hatch_paw-v1.txt",
-      "LLMImageDescription": "Edit image one, keeping composition, proportions, costumes, lighting and little wall hatch. A single black ferret forepaw and small frayed green cuff (burglar character ref 2) now protrude clearly INTO the kitchen UNDER THE LIFTED FLAP, reaching out above the floor and feeling around blindly. Show connection to opening. Only this one paw and cuff of the burglar visible. Razzy remains kneeling to the left, eyes on the paw, tray of pale lavender paste still held on knees out of reach. No paste touches the paw yet. Door padlocked. Wordless landscape felt storybook photograph.\nReference files in order: his_own_plan-act-revision-v1.webp, _refs/ferret-v2-scrappy.png"
+      "LLMImageDescription": "Edit image one, keeping composition, proportions, costumes, lighting and little wall hatch. A single black ferret forepaw and small frayed green cuff (burglar character ref 2) now protrude clearly INTO the kitchen UNDER THE LIFTED FLAP, reaching out above the floor and feeling around blindly. Show connection to opening. Only this one paw and cuff of the burglar visible. Razzy remains kneeling to the left, eyes on the paw, tray of pale lavender paste still held on knees out of reach. No paste touches the paw yet. Door padlocked. Wordless landscape felt storybook photograph.\nReference files in order: his_own_plan-act-revision-v1.webp, _refs/ferret-v2-scrappy.png",
+      "characters": [
+        "razzy",
+        "ferret"
+      ]
     },
     "a_stuck_boot": {
       "title": "Give Me a Paw",
@@ -1569,7 +1629,11 @@
       "image": "data/stories/razzy-the-rogue/a_stuck_boot-v2.webp",
       "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_stuck_boot-v2.txt",
       "LLMImageDescription": "Edit image 1 only in the background: the sage washhouse door behind the characters now has a short flight of stone steps as in image 2. Preserve the exact comic foreground action of the white weasel pulling the green-jacketed ferret away on the tray, all four dark ferret paws still planted in pale lavender paste. Flat cobbles beneath tray and pump. The steps are only under the background door, partly obscured by the ferret. Same time, set and costumes.\nReferences in order: a_stuck_boot-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png",
-      "location": "shuttered_courtyard"
+      "location": "shuttered_courtyard",
+      "characters": [
+        "ferret_post_paste",
+        "weasel"
+      ]
     },
     "washhouse_door": {
       "title": "The Washhouse Door",
@@ -1585,10 +1649,14 @@
         }
       ],
       "imageDescription": "The weasel tries the handle from the dry stone doorstep. The ferret picks paste from his toes on the cobbles below.",
-      "image": "data/stories/razzy-the-rogue/washhouse_door-v2.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/washhouse_door-v2.txt",
-      "LLMImageDescription": "Single 3:2 wordless wool diorama. Exterior setup just BEFORE the choice. Use 1 for exact door, steps and pump, 2 white weasel with brass glasses burgundy coat, 3 scrappy dark-footed ferret in green jacket and rust cap, 4 their specific night lighting and pale lavender paste. Three-quarter SIDE view clearly showing the short flight of dry stone steps and flat ground below. Weasel stands on the little top doorstep and reaches for the closed green door’s handle; low square flap by his feet. He has clean burgundy lapels. Ferret stands lower down on flat courtyard cobbles beside the steps picking lavender fluff off his toes. Soft lamplight. No soapsuds yet, nobody slips yet. Keep feet and stair edges clearly visible.\nReferences in order: _refs/shuttered-courtyard-v2.png, _refs/weasel-v4-glasses.png, _refs/ferret-v2-scrappy.png, a_stuck_boot-act-revision-v1.webp",
-      "location": "shuttered_courtyard"
+      "image": "data/stories/razzy-the-rogue/washhouse_door-v3.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/washhouse_door-v3.txt",
+      "LLMImageDescription": "Generate a NEW complete, wordless children's picture-book illustration from these individual model references. A single landscape 3:2 cinematic photograph of handmade needle-felted wool miniatures posed in a real miniature academy courtyard set at night. Image 1 is the ferret. Image 2 is the white weasel. Image 3 is the courtyard set. Match the actual puppets, character proportions, clothes, scale, textures and features, adapting poses and facial expressions to the action. Rich dark midnight blue sky, warm golden lantern glow on the faces, gently lit wool, soft natural shadows, a few distant softly glowing windows. Crisp focus on the puppets, delicate fine fibers, softly blurred distant scenery. No harsh sharpening or gritty noise. Real little tactile wool sculptures with small bodies and expressive oversized heads.\nMedium-wide exterior, the two burglars large and fully visible from feet to caps. Camera on the cobbles, a little left of center, facing the closed sage green door that fills much of the right half of the frame. Show the little square flap at the base of the door, the two shallow stone steps and the flat doorstep, a flower pot just left of the steps, iron hand pump on the far right and a warm wall lamp above it. Close enough that the upstairs window is above the crop. The wall extends out of shot to the right. Only these two burglars. No ladder, no cart, no kitten. The ferret wears his floppy rust-red cap. Story moment before a trap. At right the sly white weasel stands securely on the doorstep. Leaning forward eagerly, he is trying to turn the round knob on the RIGHT of the closed door with one white paw, the other arm bent behind his back. Face in three-quarter profile and his focus on the knob. At left in the foreground the exasperated ferret lags behind him on the cobbles. He balances on one dark foot, looks DOWN with a disgusted grimace and picks a little stretchy tuft of lavender glue out from between the toes of his lifted foot with his sticky fingers. Show the paste clumps on BOTH feet and fingertips clearly, and a couple of little discarded lilac tufts on the stones. No water or bubbles. A calm, funny moment before trouble.\nContinuity: The scrappy black-footed ferret has a dark mask, cream muzzle, frayed moss coat, patched sleeve, mustard shirt, brown trousers and dark paws. Match the ferret reference's obvious small uneven tufts of pale lavender sticky glue residue around the dark fingertips and toes wherever visible. Most of the paw is dark fur. No paw-shaped markings on the ferret. The taller slender white weasel has pink eyes, scheming brows, narrow brass glasses sitting low, charcoal flat cap, burgundy long coat, shirt and trousers, brass key and white paws. His burgundy coat is still completely clean and plain, no stains. Each character has two arms, two legs and one tail. No props in their hands apart from those specified. No book or sacks. No speech bubbles, text, frames, inset portraits or labels.",
+      "location": "shuttered_courtyard",
+      "characters": [
+        "ferret_post_paste",
+        "weasel"
+      ]
     },
     "through_the_flap": {
       "title": "Caught by the Tail",
@@ -1619,10 +1687,14 @@
         }
       ],
       "imageDescription": "The weasel falls backward above the sudsy steps, feet in the air and glasses askew. Below him, the ferret reaches up with both paste-covered paws.",
-      "image": "data/stories/razzy-the-rogue/washroom_slip-v1.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/washroom_slip-v1.txt",
-      "LLMImageDescription": "A single mid-fall action photograph on the SAME doorstep and at the exact camera angle of the first picture, one beat later. Keep left-right layout and both felt burglars precisely. A frothy sheet of white soap bubbles has just spilled out of the little flap, cascading down the two broad shallow stone steps. White weasel’s feet have shot FORWARD toward the door at the RIGHT; his torso tips sharply BACKWARD to the LEFT, both arms flying, narrow glasses askew, comic wide eyes, he is suspended momentarily above the stair edge. His burgundy coat flares. Ferret on the lower LEFT on flat cobbles reaches up to catch him, lavender paste tufts on both black paws. Capture the fall in progress before they land. Leave empty space under weasel’s back. The existing stone courtyard pump stays on right. No washbasin, no sled, no tub, bowl, bucket or cart. Warm nighttime lamplight, sharp readable silhouettes, wool diorama, 3:2 landscape wordless. Ref 1 setup and composition, ref 2 character, ref 3 ferret, ref 4 permanent architecture.\nReferences in order: washhouse_door-v2.webp, _refs/weasel-v4-glasses.png, _refs/ferret-v2-scrappy.png, _refs/shuttered-courtyard-v2.png",
-      "location": "shuttered_courtyard"
+      "image": "data/stories/razzy-the-rogue/washroom_slip-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/washroom_slip-v2.txt",
+      "LLMImageDescription": "Generate a NEW complete, wordless children's picture-book illustration from these individual model references. A single landscape 3:2 cinematic photograph of handmade needle-felted wool miniatures posed in a real miniature academy courtyard set at night. Image 1 is the ferret. Image 2 is the white weasel. Image 3 is the courtyard set. Match the actual puppets, character proportions, clothes, scale, textures and features, adapting poses and facial expressions to the action. Rich dark midnight blue sky, warm golden lantern glow on the faces, gently lit wool, soft natural shadows, a few distant softly glowing windows. Crisp focus on the puppets, delicate fine fibers, softly blurred distant scenery. No harsh sharpening or gritty noise. Real little tactile wool sculptures with small bodies and expressive oversized heads.\nMedium-wide exterior, the two burglars large and fully visible from feet to caps. Camera on the cobbles, a little left of center, facing the closed sage green door that fills much of the right half of the frame. Show the little square flap at the base of the door, the two shallow stone steps and the flat doorstep, a flower pot just left of the steps, iron hand pump on the far right and a warm wall lamp above it. Close enough that the upstairs window is above the crop. The wall extends out of shot to the right. Only these two burglars. No ladder, no cart, no kitten. The ferret wears his floppy rust-red cap. Explosive slapstick action at the instant BEFORE the ferret catches the white weasel. A gush of WHITE soapy suds pouring from the square flap of the closed door spills down the stairs. The weasel has just slipped, he is completely airborne above the steps FALLING BACKWARDS TO THE LEFT. His head is toward the left and his two bare white feet have flown out to the right; his arms flung out, spectacles askew, mouth open in comical shock, cap still on. The shorter ferret planted at lower LEFT on the cobbles is staring up in alarm and leaning forward with both dark front paws reaching out to catch the falling weasel by his coat. Clear air gap between their bodies. See pale lavender sticky glue clumps on BOTH reaching hands and BOTH feet of ferret clearly. Freeze-frame mid-slip. No basin in their path, no injuries.\nContinuity: The scrappy black-footed ferret has a dark mask, cream muzzle, frayed moss coat, patched sleeve, mustard shirt, brown trousers and dark paws. Match the ferret reference's obvious small uneven tufts of pale lavender sticky glue residue around the dark fingertips and toes wherever visible. Most of the paw is dark fur. No paw-shaped markings on the ferret. The taller slender white weasel has pink eyes, scheming brows, narrow brass glasses sitting low, charcoal flat cap, burgundy long coat, shirt and trousers, brass key and white paws. His burgundy coat is still completely clean and plain, no stains. Each character has two arms, two legs and one tail. No props in their hands apart from those specified. No book or sacks. No speech bubbles, text, frames, inset portraits or labels.",
+      "location": "shuttered_courtyard",
+      "characters": [
+        "ferret_post_paste",
+        "weasel"
+      ]
     },
     "at_the_shutters": {
       "title": "At the Shutters",
@@ -1651,25 +1723,40 @@
           "target": "one_window_short"
         }
       ],
-      "imageDescription": "Wide courtyard view: shutters open, Razzy at window, ladder tipping backward with both burglars aboard over laundry cart. Keep paste tufts and lapel prints. Dialogue comes from the moment after the picture.",
-      "image": "data/stories/razzy-the-rogue/back_in_the_yard-v2.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/back_in_the_yard-v2.txt",
-      "LLMImageDescription": "Edit only the ground floor architecture in the left background of image one. Match the raised green washroom door and short shallow stone steps directly beneath it in reference 2. Preserve the foreground backward-tipping ladder, open upper shutters, Razzy, the two burglars, their lavender marks, wicker laundry cart, night lighting and framing as closely as possible. Single wool diorama.\nReferences in order: back_in_the_yard-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png",
-      "location": "shuttered_courtyard"
+      "imageDescription": "From the open shutters, Razzy watches the ladder tip back toward the laundry cart. The weasel grips the ladder with both paws and looks back at Razzy, one lapel print partly hidden by his arm. The ferret clings to the rungs below with paste on his fingertips and toes.",
+      "image": "data/stories/razzy-the-rogue/back_in_the_yard-v4.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/back_in_the_yard-v4.txt",
+      "LLMImageDescription": "Generate a NEW complete, wordless children's picture-book illustration from these individual model references. A single landscape 3:2 cinematic photograph of handmade needle-felted wool miniatures posed in a real miniature academy courtyard set at night. Image 1 is tiny orange tabby Razzy, both ears through the plum hood, brown jacket. Image 2 is the ferret. Image 3 is the white weasel. Image 4 is the wheeled wicker laundry cart. Image 5 is the courtyard set. Match the actual puppets, character proportions, clothes, scale, textures and features, adapting poses and facial expressions to the action. Rich dark midnight blue sky, warm golden lantern glow on the faces, gently lit wool, soft natural shadows, a few distant softly glowing windows. Crisp focus on the puppets, delicate fine fibers, softly blurred distant scenery. No harsh sharpening or gritty noise. Real little tactile wool sculptures with small bodies and expressive oversized heads.\nComically dramatic action, clear SIDE view of a LADDER TIPPING BACKWARD AWAY from a high window into a laundry cart in the courtyard. Three characters only. Compose as a horizontal storybook spread. LEFT edge: the side of the tall sandstone school building, window HIGH at upper left. The little orange tabby in his plum hood leans out between flung-open sage shutters, still startled, peering across a clear wide air gap at the burglars. Below window at ground level show the little green plank door with its square flap and two low stone steps, lantern, pump nearby. CENTER: a single straight wooden ladder with two parallel rails and sturdy rungs has tipped well PAST vertical toward the RIGHT. Its bottom feet still touch cobblestones near lower center-left. Its TOP end is far to the RIGHT high above a laundry cart, slash / shape. Both terrified burglars are STILL ON that ladder, gripping for dear life, turning over their shoulders to see where they'll land. At the very top the pink-eyed spectacled weasel with the two smeared lavender prints clearly visible across his burgundy chest. Below him on the same ladder, the black-footed ferret in rust-red cap, pale lavender clumps on dark gripping fingertips and toes. Expressive wide eyes and open mouths, sharply defined readable poses, heels braced against rungs. BOTTOM RIGHT an open large low oval wicker laundry cart on wheels piled high with soft fluffy off-white linens, in position to catch them both. Nobody in cart yet. Show entire ladder and entire cart. Deep blue night with cozy lit academy windows in background.\nContinuity: The scrappy black-footed ferret has a dark mask, cream muzzle, frayed moss coat, patched sleeve, mustard shirt, brown trousers and dark paws. Match the ferret reference's obvious small uneven tufts of pale lavender sticky glue residue around the dark fingertips and toes wherever visible. Most of the paw is dark fur. No paw-shaped markings on the ferret. The taller slender white weasel has pink eyes, scheming brows, narrow brass glasses sitting low, charcoal flat cap, burgundy long coat, shirt and trousers, brass key and white paws. Very important: match the weasel model’s two distinct messy pale lavender adhesive pawprints on his burgundy lapels. One higher on viewer left and one slightly lower on viewer right, slightly smeared with stringy drips in wool. No neat badges. His paws stay clean. Each character has two arms, two legs and one tail. No props in their hands apart from those specified. No book or sacks. No speech bubbles, text, frames, inset portraits or labels.",
+      "location": "shuttered_courtyard",
+      "characters": [
+        "razzy",
+        "ferret_post_paste",
+        "weasel_post_paste"
+      ]
     },
     "one_window_short": {
       "title": "One Window Short",
       "text": "The ferret fishes his cap out of a pair of enormous drawers. Beside him, the weasel picks up his glasses and looks straight at Razzy.\n“Hang on,” he says. “That’s the kitten from the gate.”\nRazzy nearly ducks. Then he remembers who’s in the laundry cart and who’s still got the window. He stays where he is.",
-      "choices": [],
-      "imageDescription": "From the open upper window Razzy sees the two burglars sitting in the laundry cart. The ferret holds his cap tangled in bloomers. The ladder lies on the cobbles.",
-      "image": "data/stories/razzy-the-rogue/one_window_short-v2.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/one_window_short-v2.txt",
-      "LLMImageDescription": "Make one small location continuity correction to image 1: faintly visible green ground-floor door behind characters now has the little flight of stone steps from image 2. Preserve the window foreground, all character expressions and poses, the cap held up in bloomers, purple prints on burgundy coat, cart and grounded ladder. Same composition, nighttime felt diorama.\nReferences in order: one_window_short-act-revision-v1.webp, _refs/shuttered-courtyard-v2.png",
-      "location": "shuttered_courtyard"
+      "choices": [
+        {
+          "text": "Keep watch.",
+          "target": "the_empty_cart"
+        }
+      ],
+      "imageDescription": "Over Razzy’s shoulder, the two burglars sit in the laundry cart. The bareheaded ferret holds his recovered red cap in both sticky paws above the bloomers in his lap. The weasel looks up over his glasses, with two smudged lavender pawprints on his lapels. Only the middle of the long wooden ladder is visible across the foreground cobbles, both ends out of frame.",
+      "image": "data/stories/razzy-the-rogue/one_window_short-v3.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/one_window_short-v3.txt",
+      "LLMImageDescription": "Generate a NEW complete, wordless children's picture-book illustration from these individual model references. A single landscape 3:2 cinematic photograph of handmade needle-felted wool miniatures posed in a real miniature academy courtyard set at night. Image 1 is tiny orange tabby Razzy, both ears through the plum hood, brown jacket. Image 2 is the ferret. Image 3 is the white weasel. Image 4 is the wheeled wicker laundry cart. Image 5 is the courtyard set. Match the actual puppets, character proportions, clothes, scale, textures and features, adapting poses and facial expressions to the action. Rich dark midnight blue sky, warm golden lantern glow on the faces, gently lit wool, soft natural shadows, a few distant softly glowing windows. Crisp focus on the puppets, delicate fine fibers, softly blurred distant scenery. No harsh sharpening or gritty noise. Real little tactile wool sculptures with small bodies and expressive oversized heads.\nClose high angle over-the-shoulder composition from the open upstairs window, looking down at the two burglars who have landed together in a large oval wheeled wicker cart piled with cream sheets. Foreground left edge: view of the BACK of kitten Razzy at the sill in plum hood with pointed orange ears poking through, looking down. Sharp focus on the two burglars sitting side by side in that one big laundry cart, feet hidden beneath blankets. The ferret on the left in the cart is BARE HEADED with two little round ears. On his lap lie an enormous pair of cream frilly bloomers with a gathered waistband, pink ribbon and ruffled hems. He has found his floppy rust-red cap! He holds up just that single cap with BOTH dark hands together, one hand on each side of its brim, just above the bloomers. His two dark paws with clear little lilac clumps on the fingers both touch the hat ONLY. His arms fully visible from shoulders to hands. The bloomers lie by themselves on top of his lap. His head is uncovered, his grin wide. Seated at RIGHT in cart the white weasel with his two clearly visible smudged lavender pawprints on the chest of his coat grips the basket rim with his clean white paws and looks directly up through pink eyes over low brass glasses toward the kitten with a suspicious frown of recognition. In the immediate foreground between the sill and the cart, show ONLY A CROPPED MIDDLE SECTION of a very long full-size solid wooden climbing ladder lying flat on cobblestones. This ladder had reached the second storey. Show the two long thick parallel wooden side rails running on a diagonal across the bottom of the image; they continue past the lower edge and out of the right edge of frame. Neither end visible. Large, widely spaced rungs, roughly the width of the ferret's shoulders apart and wide enough for the burglars to stand on. The section of the ladder runs along the ground in front of the cart's two wheels, and is closer to the camera than the cart. The basket, faces and paws must remain unobstructed. A cream sheet with thin red stripes falls over the basket rim. The ground behind the basket is just cobblestones fading into deep blue shadow, softly lit by a lantern. No wall facing camera, no second doorway. Exactly three characters. Keep intimate focus on their expressions.\nContinuity: The scrappy black-footed ferret has a dark mask, cream muzzle, frayed moss coat, patched sleeve, mustard shirt, brown trousers and dark paws. Match the ferret reference's obvious small uneven tufts of pale lavender sticky glue residue around the dark fingertips and toes wherever visible. Most of the paw is dark fur. No paw-shaped markings on the ferret. The taller slender white weasel has pink eyes, scheming brows, narrow brass glasses sitting low, charcoal flat cap, burgundy long coat, shirt and trousers, brass key and white paws. Very important: match the weasel model’s two distinct messy pale lavender adhesive pawprints on his burgundy lapels. One higher on viewer left and one slightly lower on viewer right, slightly smeared with stringy drips in wool. No neat badges. His paws stay clean. Each character has two arms, two legs and one tail. No props in their hands apart from those specified. No book or sacks. No speech bubbles, text, frames, inset portraits or labels.",
+      "location": "shuttered_courtyard",
+      "characters": [
+        "razzy",
+        "ferret_post_paste",
+        "weasel_post_paste"
+      ]
     },
     "the_paste_pot": {
       "title": "The Paste Pot",
-      "text": "Razzy finishes his bread and cheese. The courtyard is quiet. When he takes his plate to the sink, there’s the pot he was supposed to scrub.\nHe tries the spoon. Still stuck. What would happen if a burglar put a paw in this stuff? He carries the tray over to the boot hatch.",
+      "text": "Razzy finishes his bread and cheese. The courtyard is quiet. When he takes his plate to the sink, there’s the pot he was supposed to scrub.\n“I’ll just put it by the door,” says Razzy. “I can take it out with the trash later.”",
       "location": "kitchen",
       "characters": [
         "razzy"
@@ -1797,13 +1884,13 @@
       ],
       "location": "shuttered_courtyard",
       "characters": [
-        "weasel",
-        "ferret"
+        "ferret_post_paste",
+        "weasel_post_paste"
       ],
       "imageDescription": "The weasel and ferret carry one wooden ladder across the cobbles. The weasel looks up at the open shutters while the ferret watches his footing. Paste still marks the ferret’s paws and the weasel’s lapels.",
-      "image": "data/stories/razzy-the-rogue/carrying_the_ladder-v1.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/carrying_the_ladder-v1.txt",
-      "LLMImageDescription": "New single wordless 3:2 landscape needle-felted story illustration, several minutes BEFORE the ladder gag shown in ref 1. The ladder is still horizontal, both burglars WALKING on flat cobbles carrying one long wooden ladder together, each carrying one end at waist height. Clear sturdy parallel wooden rails and simple rungs, no one climbing. Ref 1 is for the ladder design, costumes and night lighting only; ref 2 fixes the academy service court, sage door above short steps, pump, and the open upstairs shutters. Ref 3 white weasel with brass glasses, charcoal cap, burgundy coat now visibly marked with two pale lavender pawprints on lapels. Ref 4 black-footed ferret with lavender paste tufts still on his paws, dark eye mask, rust cap, scruffy green jacket. Side view walking toward the washhouse; weasel in front looks up hopefully at the open upstairs window; ferret following watches where he puts his feet, wary of the lingering suds on the steps. Readable faces, believable grip and weight. No other characters, no swinging ladder or falling, simple warm lamp glow at night, photographed wool diorama.\nReference images in order: back_in_the_yard-v2.webp, _refs/shuttered-courtyard-v2.png, _refs/weasel-v4-glasses.png, _refs/ferret-v2-scrappy.png"
+      "image": "data/stories/razzy-the-rogue/carrying_the_ladder-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/carrying_the_ladder-v2.txt",
+      "LLMImageDescription": "Generate a NEW complete, wordless children's picture-book illustration from these individual model references. A single landscape 3:2 cinematic photograph of handmade needle-felted wool miniatures posed in a real miniature academy courtyard set at night. Image 1 is the ferret. Image 2 is the white weasel. Image 3 is the courtyard set. Match the actual puppets, character proportions, clothes, scale, textures and features, adapting poses and facial expressions to the action. Rich dark midnight blue sky, warm golden lantern glow on the faces, gently lit wool, soft natural shadows, a few distant softly glowing windows. Crisp focus on the puppets, delicate fine fibers, softly blurred distant scenery. No harsh sharpening or gritty noise. Real little tactile wool sculptures with small bodies and expressive oversized heads.\nThis is a stealthy funny procession. Wide exterior at night. Only two characters, head to toe. They WALK TOGETHER toward the RIGHT across level cobbles in the foreground, carrying ONE long straight wooden ladder BETWEEN them horizontally at hip height. Broadside three-quarter view of their fronts, unobstructed faces. The ladder is parallel to the ground, two wooden rails joined by several straight rungs. Shorter ferret in rust red floppy cap at LEFT rear end looks down suspiciously at his next step with a grumpy scowl as he grips his end, his fingertips and toes still clumped with lavender glue. Tall spectacled white weasel at RIGHT front end secretly pleased with his idea looks UP toward the open second-floor window as he carries his end. He has two highly visible smudged lavender prints above the rails on the chest of his coat. See the facade in reference 3 on the right behind them with its open upper shutters, open window, dry golden stone, lit wall lantern, pump, green washhouse door and a tiny patch of leftover white suds on the shallow steps. Camera low enough to see the upper window, high enough to see the ladder clearly. They are only carrying the ladder. No climbing, no kitten or observers, no cart.\nContinuity: The scrappy black-footed ferret has a dark mask, cream muzzle, frayed moss coat, patched sleeve, mustard shirt, brown trousers and dark paws. Match the ferret reference's obvious small uneven tufts of pale lavender sticky glue residue around the dark fingertips and toes wherever visible. Most of the paw is dark fur. No paw-shaped markings on the ferret. The taller slender white weasel has pink eyes, scheming brows, narrow brass glasses sitting low, charcoal flat cap, burgundy long coat, shirt and trousers, brass key and white paws. Very important: match the weasel model’s two distinct messy pale lavender adhesive pawprints on his burgundy lapels. One higher on viewer left and one slightly lower on viewer right, slightly smeared with stringy drips in wool. No neat badges. His paws stay clean. Each character has two arms, two legs and one tail. No props in their hands apart from those specified. No book or sacks. No speech bubbles, text, frames, inset portraits or labels."
     },
     "kitten_roar": {
       "title": "Razzy’s Biggest Roar",
@@ -1817,13 +1904,664 @@
       "location": "entrance_hall",
       "characters": [
         "razzy",
-        "ferret",
-        "weasel"
+        "ferret_post_paste",
+        "weasel_post_paste"
       ],
-      "imageDescription": "Seen from inside the window, Razzy roars into the ferret’s face. The ferret props his chin on his paw at the sill, and the weasel calmly holds the upright ladder.",
-      "image": "data/stories/razzy-the-rogue/kitten_roar-v3.webp",
-      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/kitten_roar-v3.txt",
-      "LLMImageDescription": "Precisely edit the supplied finished storybook illustration. On the dark ferret forepaw resting horizontally on the sill at bottom center remove the entire lavender paw-shaped emblem, all of its dots and center pad. Replace with continuous natural dark brown wool fur matching adjacent paw fur; a single faint uneven streak of dry pale lavender paste can cling to a couple fibers near his cuff. No symbol on ferret. The TWO lavender pawprints on the white weasel’s burgundy coat at right remain exactly as in the original. Keep poses, faces, expression, window, night, lighting, ladder grip and crop identical. Landscape 3:2 wordless felt miniature photograph.\nReference image: kitten_roar-v2.webp"
+      "imageDescription": "Razzy tries to roar at the upstairs window. The ferret props his chin on one paw, lavender paste clinging to his dark fingertips. The weasel with two uneven paste prints on his lapels holds the ladder upright.",
+      "image": "data/stories/razzy-the-rogue/kitten_roar-v4.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/kitten_roar-v4.txt",
+      "LLMImageDescription": "Generate a NEW complete, wordless children's picture-book illustration from these individual model references. A single landscape 3:2 cinematic photograph of handmade needle-felted wool miniatures posed in a real miniature academy courtyard set at night. Image 1 is tiny orange tabby Razzy, both ears through the plum hood, brown jacket. Image 2 is the ferret. Image 3 is the white weasel. Image 4 gives sandstone and sage shutter materials only. Match the actual puppets, character proportions, clothes, scale, textures and features, adapting poses and facial expressions to the action. Rich dark midnight blue sky, warm golden lantern glow on the faces, gently lit wool, soft natural shadows, a few distant softly glowing windows. Crisp focus on the puppets, delicate fine fibers, softly blurred distant scenery. No harsh sharpening or gritty noise. Real little tactile wool sculptures with small bodies and expressive oversized heads.\nFunny intimate close up of a failed attempt to scare the burglars. Camera INSIDE the upper room at window sill level looking straight out, just over the kitten's shoulder. These are the only three characters. At left foreground, profile of tiny orange tabby Razzy looking RIGHT, his cream little paws braced on the inside stone sill. Mouth wide open in his biggest attempt to roar. Just a few inches from him at the center outside, the black-footed ferret in his floppy rust-red cap looks deeply unimpressed with half-closed eyes and an amused smirk, propping his chin casually in one dark paw, elbow resting on sill, the other dark forepaw sprawled lazily on the sill. Little irregular clumps of pale lilac paste still clearly visible on the fingertips of both hands. Absolutely NO print on the ferret. Outside at right the scheming white weasel with glasses looks directly at the kitten with amused suspicion and grips the two upright tips of a wooden ladder with his clean paws. Show his burgundy lapels with a messy pair of slightly streaky lilac prints. Only the very top of the ladder is seen, two short vertical wooden tips and a horizontal rung at bottom right. They are calmly perched together upright, no one falling. Tight three-face composition, sage shutters framing edges and deep blue night sky beyond them. No courtyard floor or feet in this view.\nContinuity: The scrappy black-footed ferret has a dark mask, cream muzzle, frayed moss coat, patched sleeve, mustard shirt, brown trousers and dark paws. Match the ferret reference's obvious small uneven tufts of pale lavender sticky glue residue around the dark fingertips and toes wherever visible. Most of the paw is dark fur. No paw-shaped markings on the ferret. The taller slender white weasel has pink eyes, scheming brows, narrow brass glasses sitting low, charcoal flat cap, burgundy long coat, shirt and trousers, brass key and white paws. Very important: match the weasel model’s two distinct messy pale lavender adhesive pawprints on his burgundy lapels. One higher on viewer left and one slightly lower on viewer right, slightly smeared with stringy drips in wool. No neat badges. His paws stay clean. Each character has two arms, two legs and one tail. No props in their hands apart from those specified. No book or sacks. No speech bubbles, text, frames, inset portraits or labels."
+    },
+    "the_empty_cart": {
+      "title": "All Quiet",
+      "text": "Razzy only meant to close his eyes for a second. How long has he been leaning on this windowsill?\nHe looks all around the courtyard, even under the cart. The burglars are gone!\nHe’s halfway to bed when he hears a familiar voice downstairs.\n“Are you quite sure there aren’t any more snakes?”",
+      "location": "shuttered_courtyard",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "laundry_cart"
+      ],
+      "imageDescription": "Razzy leans over the sill above the ladder. The burglars have left the striped towel and pink-bowed drawers draped over the big wicker cart.",
+      "choices": [
+        {
+          "text": "Creep downstairs.",
+          "target": "under_the_kitchen"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_empty_cart-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_empty_cart-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. New photograph a minute after the last image, same close angle down through the same green shutters onto moonlit cobblestones. Keep that exact staging and sense of scale. The little kitten seen from behind in the lower left leans way over the sill, craning his neck. Below him filling much of the frame is the big abandoned oval wicker cart on stout wooden wheels, bedding still rumpled inside. The red-striped towel hangs over the front right lip, the white frilly bloomers with pink bow lie over the near left lip. A long ladder lies flat on the ground between cart and sill, extending out of frame on both sides. Warm pool from a wall lantern. Only Razzy is here, the two occupants of the cart have vanished.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) The wheeled wicker laundry cart 3) Previous moment for framing and prop placement only\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "under_the_kitchen": {
+      "title": "Under the Kitchen",
+      "text": "“You saw them chase that little tin rat out of the tunnel,” says the weasel. “Now give me a paw.”\nRazzy knows where those voices are coming from. He climbed those same cellar steps himself.\nWhile he was watching the windows, the burglars were crawling in under the kitchen!",
+      "location": "kitchen",
+      "characters": [
+        "razzy"
+      ],
+      "imageDescription": "From the kitchen doorway Razzy sees a glow creeping across the floor from the cellar doorway on the right. The pumpkins are on the low shelf across the room. The burglars are still out of sight.",
+      "choices": [
+        {
+          "text": "Meanwhile, in the village…",
+          "target": "the_village_watch"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/under_the_kitchen-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/under_the_kitchen-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. An intimate suspenseful view from behind the slightly ajar door into the unoccupied academy kitchen at night. Close three-quarter view of Razzy at left foreground peering around the jamb, his eyes wide, ears pressed low, one paw clamped to the wood. Follow his gaze to a thin wedge of orange lantern light creeping across the stone floor from the cellar doorway at the extreme RIGHT edge. Its source is still hidden below the floor. Across the kitchen the two remaining pumpkins sit on the low shelf beneath flour sacks. The little serving lift shutter is closed. Window on the left shows dark blue night. Keep the cellar itself out of view. Only Razzy is visible. A hushed pool of moonlight and that amber glow.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) Kitchen architecture. Night outside, two pumpkins remain on low shelf. Lift rope hidden INSIDE right jamb.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_village_watch": {
+      "title": "A Missing Pupil",
+      "text": "“We left one of our pupils behind,” Professor Burrowes tells the village watch, still out of breath. “His name’s Razzy. He’s only this tall. What if he’s tried to walk all the way to the dig on his own?”\n“We’ll come with you, Professor,” says the bear. “We can search the road together.”",
+      "location": "watch_station",
+      "characters": [
+        "burrowes",
+        "village_watch"
+      ],
+      "imageDescription": "Burrowes holds one paw at kitten height as the bear listens and the terrier picks up a lantern in the village watch station.",
+      "choices": [
+        {
+          "text": "Back to Razzy.",
+          "target": "the_cellar_steps"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_village_watch-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_village_watch-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Night at a village watch station. A breathless little Professor Burrowes has rushed to the open doorway on the left, leaning forward anxiously with his empty paw held palm-down at kitten height beside his hip to indicate how small the missing pupil is. His mouth open mid-sentence, his other paw against his chest. On the right the two uniformed watchmen listen with immediate concern: the tall broad brown bear bends to meet his eyes and the shorter grey terrier picks up a brass-handled lantern from a wooden desk, ready to help. All three distinct and present once. Cosy lamplit stone office, pegs, open oak doorway onto a blue moonlit village street, sympathetic faces are the focus.\n\nMatch these references in order. 1) Professor Burrowes, a short plump dark-brown mole with a broad rosy-brown nose, broad digging paws and pale blunt claws, wearing thick round tortoiseshell spectacles, an ochre waistcoat, oatmeal shirt and rumpled moss-brown jacket. 2) The two watchmen together, a broad chestnut bear and shorter grey terrier in matching dark teal coats, shoulder capes and brass badges.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_cellar_steps": {
+      "title": "On the Cellar Steps",
+      "text": "“You go first,” says the ferret. “I’ll hold the light.”\nIf only Razzy had shut the cellar door! Now the weasel’s at the top of the steps, right between Razzy and the way back to the hall.\nHow’s he going to get out of the kitchen?",
+      "location": "kitchen",
+      "characters": [
+        "razzy",
+        "weasel_post_paste"
+      ],
+      "imageDescription": "Razzy stands by the two pumpkins and an open flour sack. The serving lift is open. Only the weasel’s head peeks around the right-hand doorway, with lantern light from the unseen ferret on the floor.",
+      "choices": [
+        {
+          "text": "Shake out the sack of flour.",
+          "target": "in_a_cloud_of_flour"
+        },
+        {
+          "text": "Ride up in the serving lift.",
+          "target": "going_upstairs"
+        },
+        {
+          "text": "Send the pumpkins down the stairs.",
+          "target": "the_whole_shelf"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_cellar_steps-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_cellar_steps-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Make a new photograph of this very same kitchen a few moments later, same camera, looking across a single smooth continuous level floor all the way to the right wall. Razzy is now across the room, tucked close to the tall shelf just left of the pantry door. Two large pumpkins still sit inside its bottom shelf at his knee, an open sack of flour at his feet. He glances to his right. At the extreme right edge of the picture just the white weasel's head in dark cap and spectacles peeks sideways around the vertical wooden jamb into the kitchen, his chin well above the floor. A stripe of orange lantern light reaches across the flat tiles from the room beyond. The little serving hatch on the back wall stands open with a short knotted pull cord just inside its right edge.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. Two uneven pale lavender paste prints mark his burgundy lapels where the ferret caught him. The print on his right lapel sits higher. The lower one on his left trails down the coat. His own white paws are clean. 3) The preceding page. Match the room, shelves, contents and light, now moving Razzy across to the pumpkin shelf.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "in_a_cloud_of_flour": {
+      "title": "In a Cloud of Flour",
+      "text": "Razzy can hear the burglars coughing. They’ll never see him slip past now. If only he could find the door!\nHe feels around for the handle. Just as he thinks he’s found it, something squeezes his paw back.",
+      "location": "kitchen",
+      "characters": [
+        "razzy",
+        "weasel_post_paste"
+      ],
+      "imageDescription": "In the clearing flour cloud a flour-white Razzy and a flour-white weasel stand nose to nose, holding paws. Flour belongs only to this retry.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "the_cellar_steps"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/in_a_cloud_of_flour-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/in_a_cloud_of_flour-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Create a fresh side-on, medium full pose photograph. Just as the luminous cloud of flour clears, the two flour-coated characters find themselves nose to nose in a startled handshake. The little tabby looks up wide-eyed, mouth open, and the white weasel crouches and leans down to stare back in equal surprise. The weasel's left side faces us. On the single visible burgundy lapel by his belt is ONE lavender paw print with a drip. His far lapel is hidden behind his turned body. Flour lies thickly on their hoods, cap and clothes, swirling in warm light above the floor. Two pumpkins still on the low shelf in the soft background. Capture the lovely startled expressions and shape of the last photo.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. 3) The preceding page for the kitchen and lighting. 4) Pose and backlit flour inspiration only. Follow the weasel model sheet for the costume.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "going_upstairs": {
+      "title": "Going Up",
+      "text": "The tray has barely started to rise when it gets an awful lot heavier. Razzy pulls until his paws hurt, but he can’t get it to go another inch.\n“Let go!” he cries.\n“Hurry up!” the ferret calls to the weasel. “I’ve got him!”",
+      "location": "kitchen",
+      "characters": [
+        "razzy",
+        "ferret_post_paste"
+      ],
+      "imageDescription": "Razzy strains at the serving lift rope inside the kitchen hatch. The ferret clings to the rising tray with both paws, feet swinging clear of the floor.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "the_cellar_steps"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/going_upstairs-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/going_upstairs-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. A new tight photo in the kitchen at night, looking straight at the familiar small square serving hatch among copper pans. A disastrous getaway! A little wooden food tray has risen halfway up INSIDE the open hatch. Crouched on the tray Razzy hauls on the knotted pull rope at the right inside edge and looks down in alarm. The masked ferret caught the front lip of the tray with both black paws and has been lifted right off the kitchen floor, dangling at full stretch OUTSIDE the hatch against the plaster wall with his toes clear of the flagstones, knees tucked, squealing for help. The kitten's and ferret's eyes meet. A small overturned stool at the foot of the wall. Let us see the air between his feet and the floor. Frame the two of them closely, in warm coppery light.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. 3) The little wooden serving hatch and its pull rope, copper pans and pantry door. Match the hatch construction and relative size of the kitten. 4) Kitchen at night. Light and room only.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_whole_shelf": {
+      "title": "The Whole Shelf",
+      "text": "For a moment it’s so quiet down in the cellar that Razzy worries he might have hurt them.\n“Get it off!” comes a muffled voice. “I can’t see a thing!”\nRazzy lets out a snort of laughter. The weasel hears him.\n“There he is!”",
+      "location": "kitchen",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "imageDescription": "From the cellar, Razzy peeks down from the doorway. The weasel points up through pumpkin pulp on his glasses while the ferret tries to pull a split pumpkin off his head. The second pumpkin bounces down behind them.",
+      "choices": [
+        {
+          "text": "Race upstairs.",
+          "target": "the_upper_landing"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_whole_shelf-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_whole_shelf-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Stage a fresh comic accident in the same cellar as the last reference, at night. Camera near the cellar floor looking UP the broad straight steps. At the top kitchen doorway only the little orange hooded kitten leans over the edge, eyes wide and paw over his mouth stifling laughter. In the foreground at the bottom the muddy ferret in olive jacket is sitting with an entire split orange pumpkin stuck like a helmet over his head, his face completely hidden. Both black paws struggle to pull the pumpkin off, his rust cap concealed inside. Big ragged crack in shell with dangling strands and seeds. Next to him the tall white weasel in burgundy glares UP toward the kitten, fresh orange pulp and seeds splattered across his spectacles, both lavender prints remain on his coat. A second, last small whole pumpkin mid bounce down the steps. Lantern on floor lights the pair in honey gold, blue light upstairs. Three figures only. The reference is for the stairs alone.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. Two uneven pale lavender paste prints mark his burgundy lapels where the ferret caught him. The print on his right lapel sits higher. The lower one on his left trails down the coat. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 4) Cellar architecture and staircase only, new cast and action\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_upper_landing": {
+      "title": "At the Top of the Stairs",
+      "text": "Razzy stops at the top of the stairs to catch his breath. He can hear the ferret puffing away down below, but where’s the weasel?\nHe takes out his compass. The needle swings toward a stone in the wall.",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "ferret_post_pumpkin"
+      ],
+      "items": [
+        "seekers_compass"
+      ],
+      "imageDescription": "Razzy studies a loose stone beside the upper landing with his compass in his paws. The ferret has only just reached the foot of the stairs. The weasel is out of sight.",
+      "choices": [
+        {
+          "text": "Slide down the banister.",
+          "target": "straight_into_the_sack"
+        },
+        {
+          "text": "Try the stone the needle points to.",
+          "target": "inside_the_wall"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_upper_landing-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_upper_landing-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. High-angle view from the UPPER landing looking DOWN a long curving staircase at night. In the close left foreground Razzy stands beside the stone wall, his tiny brass compass cupped in his paw. Its red needle points left toward a slightly raised stone beside his face. He looks up from it toward that stone, anxious and curious. The warm polished banister starts right beside Razzy and sweeps down toward the far right background. Let us see the long empty run of teal-carpeted steps between him and the ground floor. WAY DOWN BELOW, on the stone floor beside the very bottom step, the little distant red-capped ferret has only just arrived, looking up at Razzy. Make the ferret about a quarter of Razzy's apparent height, clearly recognizable as a whole figure with his feet on the ground, far from the handrail. Only these two characters. Golden light from the hall below, soft blue night behind the diamond glass. Frame the foreground compass and the inviting curved length of polished railing with equal care.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) Tiny palm-sized brass compass with patinated green rim and red needle 4) Entrance hall layout, polished curved wooden stairs, dark teal runner with gold edges, sandstone and thistle banners 5) Shape of the banister and stairhead only, clear of luggage and laundry\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "straight_into_the_sack": {
+      "title": "All the Way Down",
+      "text": "Halfway down the banister, Razzy dares to let go with both paws. He’s never gone this fast in his life!\nThen he sees the weasel waiting at the bottom. How do you stop?",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin"
+      ],
+      "items": [
+        "burglars_sack"
+      ],
+      "imageDescription": "Razzy flies off the end of the banister, paws spread, straight into the open sack held by the delighted weasel. Pumpkin strings, dirt and two lavender prints on the weasel. No laundry cart or luggage.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "the_upper_landing"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/straight_into_the_sack-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/straight_into_the_sack-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. A very fast ride ends badly. Dynamic side view at the FOOT of the grand staircase, warm light in the hall at night. From top left the polished wooden handrail curves down to a low rounded end. Razzy has just sailed clean off that end, feet first, tail trailing behind, arms flung wide, eyes huge with shock. His feet are just entering the wide dark oval mouth of a big empty burlap sack. On the right the delighted white weasel, red coat flecked with two lavender prints and pumpkin on his cheek, holds the sack wide open with both paws directly below him like a catcher. Make the expressions and trajectory the heart of the photograph.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. Two uneven pale lavender paste prints mark his burgundy lapels where the ferret caught him. The print on his right lapel sits higher. The lower one on his left trails down the coat. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 3) Soft large tan burlap sack with rolled lip 4) Entrance hall layout, polished curved wooden stairs, dark teal runner with gold edges, sandstone and thistle banners\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "inside_the_wall": {
+      "title": "Inside the Wall",
+      "text": "The stone tips under Razzy’s paw and a narrow door opens. He slips inside just as the ferret cries, “Where’d he go?”\nRazzy follows the map in the founder’s notebook along a passage to the portraits outside his bedroom. He’s about to step out when he hears the ferret again. “Try behind the curtains!”",
+      "location": "hidden_gallery",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "items": [
+        "founders_notebook",
+        "founders_plans"
+      ],
+      "imageDescription": "From inside the secret passage Razzy watches the ferret search under the bench and the weasel behind a curtain. Razzy has the folded plan in one paw and the other over his mouth.",
+      "choices": [
+        {
+          "text": "Slip out behind them.",
+          "target": "by_the_tapestry"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/inside_the_wall-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/inside_the_wall-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Intimate view from INSIDE a hidden passage looking out through a narrow gap in the masonry into the portrait corridor at night. In the dim foreground on the left, a side view of Razzy peeking through the gap, stifling a giggle with one paw, an old folded floor plan clutched against his chest with the other. Beyond, in a pool of warm light, the ferret stoops to look under a short bench and the weasel peers behind a long burgundy curtain. Their backs turned toward Razzy. Pictures of old animal explorers in wood frames, blue moonlight through the arched window. Keep the passage snug, the opening large enough to see the two searchers.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) From behind, slender white weasel in long burgundy coat with brass belt key and muddy hems, curled long white tail, pumpkin pulp on charcoal flat cap. From this viewpoint his lapels are hidden and his back and sleeves are plain burgundy. 4) Folded parchment plan with sepia lines 5) Portrait corridor and founder’s dark green textile with gold castle, founder over open book and leafy border\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "by_the_tapestry": {
+      "title": "By the Tapestry",
+      "text": "Razzy’s almost past the burglars when the ferret steps on the very tip of his tail.\n“YOW!”\nThey both turn around. Razzy backs up until he feels the founder’s tapestry against his ears. One corner hangs within reach.",
+      "location": "portrait_corridor",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "imageDescription": "Razzy has jerked his tail free. Both burglars are close together in front of him, between him and the open corridor. The tapestry still hangs on its two hooks. Keep clear of the damaged hatch. Preserve paste, dirt and pumpkin marks.",
+      "choices": [
+        {
+          "text": "Pull the tapestry down over them.",
+          "target": "under_the_tapestry"
+        },
+        {
+          "text": "Swing past them on the tapestry.",
+          "target": "rolled_up_tight"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/by_the_tapestry-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/by_the_tapestry-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Cornered. A dramatic kitten-height shot looking along this exact moonlit portrait corridor. Razzy backed tight against the bottom corner of the founder's tapestry on the right. He hugs his own striped tail to his chest in both paws, wincing, ears back. His gaze flicks up. On the left the two taller thieves have spun around together and now fill his way out — the ferret slightly lower, crouched and reaching, the white weasel crowding behind his shoulder. A little space remains between them and the kitten. Show the green and gold tapestry still hanging flat on the wall from two small loops, its corner brushing Razzy's shoulder. Amber light from a wall sconce, blue windows, clear floor.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 4) Portrait corridor and founder’s dark green textile with gold castle, founder over open book and leafy border\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "rolled_up_tight": {
+      "title": "All Wrapped Up",
+      "text": "Razzy grabs the corner and swings his feet right over the weasel’s head. Then the tapestry slips off its hooks, and Razzy rolls across the floor with it.\n“Have you got your end?” the weasel asks the ferret.\nA little voice from inside the roll says, “Could you put me down, please?”",
+      "location": "portrait_corridor",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "imageDescription": "The weasel and ferret carry opposite ends of the rolled tapestry. Razzy’s face peeks out between the folds at the near end.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "by_the_tapestry"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/rolled_up_tight-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/rolled_up_tight-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Two walking adults carry a captive, like carrying a rolled carpet. Place the tall white weasel standing at the LEFT of the photo, the scruffy masked ferret standing at the RIGHT. Both look smug. Each thief uses both paws to support a different end of the same thick horizontal cylinder of green and gold castle tapestry, waist high. Closest to us the open circular end of the roll projects well beyond the white weasel's paws toward the camera. INSIDE concentric rings of folded cloth we see just one tiny face, a forlorn orange kitten in a plum hood looking up at the weasel. The kitten is completely wrapped inside. A short orange striped tail tip pokes from the far end. Both thieves' legs stepping along the moonlit stone corridor. Two empty hooks on a bare wall.\n\nMatch these references in order. 1) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 4) Portrait corridor and founder’s dark green textile with gold castle, founder over open book and leafy border\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "under_the_tapestry": {
+      "title": "Under the Tapestry",
+      "text": "Razzy gives the corner a good hard yank and ducks out of the way. For a moment all he can hear is the scuffling of paws.\n“I’ve got him!” shouts the ferret. “I’ve got him by the tail!”\n“Help!” cries the weasel. “He’s got me by mine!”",
+      "location": "portrait_corridor",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "imageDescription": "The tapestry wriggles around two completely hidden figures on the floor. Razzy peeks around the corner with a paw over his mouth. Save the tail reveal for the next page.",
+      "choices": [
+        {
+          "text": "Slip away down the corridor.",
+          "target": "let_go_of_my_tail"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/under_the_tapestry-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/under_the_tapestry-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. In the lamplit portrait corridor at night the one large heavy green and gold tapestry has fallen to the clear stone floor. Its embroidered gold castle and leafy border fold naturally over TWO distinctly separate wriggling lumps under the same fabric. Every edge rests on the floor, completely concealing the two shapes beneath the cloth. The stone wall above is bare except for two empty hooks. On the right of the frame only Razzy is visible, peeking from around a corner in the foreground, eyes squeezed with laughter, one small cream paw firmly over his mouth as he watches. Soft warm sconce and cool blue moonlight.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) Portrait corridor and founder’s dark green textile with gold castle, founder over open book and leafy border\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "let_go_of_my_tail": {
+      "title": "Two Burglars",
+      "text": "“Let go of my tail,” says the weasel.\n“Then where’s the kitten?” asks the ferret.\n“I don’t care!” the weasel shouts. “We’re getting that treasure and getting out of here!”\nRazzy’s halfway down the corridor when he hears that. He’d almost forgotten about the vault.",
+      "location": "portrait_corridor",
+      "characters": [
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "imageDescription": "The burglars sit side by side on the fallen tapestry. The ferret proudly holds up the end of the weasel’s white tail in both paws. The tail curves back to the weasel’s coat. Razzy has already slipped away.",
+      "choices": [
+        {
+          "text": "Hurry to the vault.",
+          "target": "the_vault_door"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/let_go_of_my_tail-v5.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/let_go_of_my_tail-v5.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. New medium close two-shot. In the very center of the photograph show one very clear WHITE TAIL in a gentle J curve, about the length of the weasel's arm. It emerges at the white weasel’s hip beside the hem of his coat, arcs freely against dark green wool, and comes UP to the level of the proud ferret's chest, where he holds the tip aloft in his black paws. Show the whole shape of the tail between the two thieves. They sit close, side by side on the crumpled gold castle tapestry. The ferret at left is beaming at his prize. The white weasel at right looks down at his own captured tail in furious disbelief, one lavender print on each lapel. The empty corridor behind, two bare hooks, warm wall lantern.\n\nMatch these references in order. 1) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 2) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 3) Reference for their expressions and for how closely they sit together, keeping their hips side by side. Raise the white tail into the center of the composition.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_vault_door": {
+      "title": "The Academy Vault",
+      "text": "Razzy’s been waiting all year for a chance to see inside the vault. He once spent a whole lunch break peering through the keyhole. All he could see was the back of a cupboard.\nThe weasel gives his little pick one last twist. This time the door swings wide open.",
+      "location": "school_vault",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "items": [
+        "burglars_sack",
+        "silver_ship"
+      ],
+      "imageDescription": "From Razzy’s hiding place, the open door frames gold crowns, carved animals and a little silver ship with delicate sails. The weasel has a lock pick, the ferret an empty sack. Preserve paste, dirt and pumpkin marks.",
+      "choices": [
+        {
+          "text": "Take a closer look.",
+          "target": "the_silver_ship"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_vault_door-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_vault_door-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. The first glimpse inside the vault. From the shadow behind little Razzy's hood and pricked ears at the very left edge look past him into the warmly lit arched opening. The great oak door swings wide to the right, the weasel beside its large brass keyhole with a small bent lock pick in his paw, beaming at the contents. The ferret with an empty soft tan burlap sack hanging slack from his black paw is seen in three quarter back view on the left. Frame the trove between the burglars. In the middle of the back middle shelf, a delicate silver sailing ship shines against the teal wool, flanked by little gold crowns on the right and carved wooden animals at left. A few coins, pottery and little treasures on other shelves. Night.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 4) Palm-sized silver ship, exactly two fine stitched sails and one mast 5) Open academy vault with teal-lined shelves, oak door on right and large brass keyhole\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_silver_ship": {
+      "title": "The Silver Ship",
+      "text": "Razzy nearly shouts, “Careful!” Professor Burrowes spent a whole winter fixing those tiny silver sails, and the ferret’s just dropped the ship into a sack full of gold.\nHow can he stop them? Then he remembers there’s only one way out with a sack that big. They’ll have to use the front doors.",
+      "location": "school_vault",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "items": [
+        "burglars_sack",
+        "silver_ship"
+      ],
+      "imageDescription": "The ferret lifts a small crown in both paws while the weasel holds the sack open. Two silver sails stick up above the coins. Razzy covers his mouth at the edge of the doorway.",
+      "choices": [
+        {
+          "text": "Get to the entrance hall first.",
+          "target": "lights_at_the_gate"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_silver_ship-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_silver_ship-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Fresh photograph inside the vault a moment later. Close on a bulging tan burlap sack of coins resting on the floor, with the tip of a delicate stitched silver sail and its mast sticking out of the gold. At right, the white weasel looks down, holding the mouth of the sack open with both white paws. Behind the sack on the left, the masked ferret has just taken a tiny gold crown off the shelf. He holds that crown in BOTH black paws together at chest height, elbows tucked, about to drop it on top of the ship. A clear gap between the crown and the sack. The little gold crown is cupped in his two paws. At the near left edge we see only the worried face in a plum hood and a cream paw over the kitten's mouth, peeking from behind the vault arch. The carved fox and owl still stand together on the left of the teal shelf, with a bare patch in the middle. Warm golden lamplight.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 4) Palm-sized silver ship, exactly two fine stitched sails and one mast 5) The vault and shelves from the previous moment. Match architecture, keeping the empty spot where the silver ship was.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "lights_at_the_gate": {
+      "title": "At the School Gate",
+      "text": "The professor and the watchmen have stopped at every farmhouse along the road. Nobody’s seen Razzy.\nAll the way back, Burrowes has been hoping to see a light in Razzy’s window. But the whole school is dark.\n“Let’s try his bedroom first,” he says. “He might be asleep.”",
+      "location": "courtyard_gate",
+      "characters": [
+        "burrowes",
+        "village_watch"
+      ],
+      "imageDescription": "Burrowes and the same two watchmen hurry in through the academy gate carrying lanterns. Burrowes looks up at the unlit dormitory windows. The front doors are still across the courtyard.",
+      "choices": [
+        {
+          "text": "Back to Razzy.",
+          "target": "by_the_winch"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/lights_at_the_gate-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/lights_at_the_gate-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Wide night exterior, looking into the courtyard from the academy gate. Professor Burrowes, the single short mole, hurries ahead of two watchmen on the cobbles, head turned up in worried three-quarter profile searching the completely dark upper windows. His spectacles rimmed by faint moonlight. The bear and terrier follow on either side carrying warm brass lanterns. We see all three walking in from the side in the foreground, at a distance across the deserted moonlit courtyard the tall arched oak doors with black iron strap hinges and round ring handles are still firmly closed. Long shadows, quiet blue night, autumn wind lifting the hem of a cape.\n\nMatch these references in order. 1) Professor Burrowes, a short plump dark-brown mole with a broad rosy-brown nose, broad digging paws and pale blunt claws, wearing thick round tortoiseshell spectacles, an ochre waistcoat, oatmeal shirt and rumpled moss-brown jacket. 2) The two watchmen together, a broad chestnut bear and shorter grey terrier in matching dark teal coats, shoulder capes and brass badges. 3) Academy gate and exterior of the heavy arched front doors\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "by_the_winch": {
+      "title": "The Chandelier",
+      "text": "“Can we put it down for a minute?” begs the ferret.\n“We’re nearly there,” says the weasel. “Keep walking.”\nRazzy’s never lowered the chandelier without a teacher beside him. His paw trembles as he lifts the catch. As soon as he lets go of the handle, that heavy ring will come crashing down.",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "items": [
+        "burglars_sack",
+        "hall_chandelier"
+      ],
+      "imageDescription": "Four taut chains run from a central ring to the front and back of the candlelit hoop. The weasel and ferret approach from the left carrying the heavy sack. Razzy watches from the winch at the right.",
+      "choices": [
+        {
+          "text": "Release the chandelier.",
+          "target": "too_soon"
+        },
+        {
+          "text": "Wait a little longer.",
+          "target": "down_it_comes"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/by_the_winch-v12.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/by_the_winch-v12.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. New photograph from a slightly elevated gallery viewpoint at night. The wide chandelier in the upper middle is seen from just ABOVE the rim like the last reference, with all FOUR taut chains visibly joined to the top of the hoop. The two front chains come toward the camera all the way to the near rim. The two back chains connect to the far rim. A single iron suspension ring above them. Give the chains a plain warm sandstone backdrop. Far left the burglars approach from the side, the white weasel leading and the masked ferret lagging behind, lugging one huge patched tan sack together. A strip of open floor separates the pair from the place directly beneath the hoop. At right Razzy watches them, ready to release the winch crank. Closed oak double doors, black iron straps, three dark green thistle banners. The only light comes from the glowing candles and the wall lamps.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 4) Reference for the warm night lighting, uncluttered walls, positions of the two burglars and the watchful kitten at the winch only. Use the final photograph for the chandelier construction. 5) The exact chandelier. Follow the FOUR taut black link chains from the master ring down to the four separate mounting points on the iron hoop. Match the viewing angle slightly above the rim, the gold thistle pennants and individual ivory candles, now burning.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "too_soon": {
+      "title": "Too Soon",
+      "text": "The moment Razzy lets go, he realizes the burglars aren’t under the chandelier yet! He grabs for the handle, but it’s already spinning too fast.\n“There he is!” shouts the ferret.",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_pumpkin",
+        "ferret_post_pumpkin"
+      ],
+      "items": [
+        "burglars_sack",
+        "hall_chandelier"
+      ],
+      "imageDescription": "The chandelier has fallen empty in front of the doors. The thieves have abandoned the sack to the left and race around the ring toward Razzy at the winch.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "by_the_winch"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/too_soon-v5.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/too_soon-v5.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Fresh camera angle, tight horizontal action shot. Against the backdrop of plain stone wall lamps and the heavy arched double doors, left to right across the foreground the thrown-off-balance pair of thieves have lunged at the kitten. He recoils against the wooden winch at right. Capture their angry faces, outstretched paws and his shocked expression. Keep the distance of one leap between them. Behind them at the back of the shot, right between them and the doors, the wide unlit chandelier lies flat and empty on the stone floor with the chains piled inside. A lumpy patched tan sack still packed with gold lies abandoned on the floor to the left of the empty hoop. Frame close enough to fill the whole background with the arched entrance doors, dark iron hardware, flower pot and golden thistle banners. Warm lamplight and natural shadows.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. 4) One wide dark iron chandelier hoop with gold thistle pennants and short ivory candles 5) Same night interior, blue glass, stairs on left, three gold thistle banners above plain double oak doors with black straps and ring handles, brass-lit winch on the opposite pillar. Keep the soft natural lighting and clear floor space.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "down_it_comes": {
+      "title": "A Rain of Gold",
+      "text": "Razzy waits until both burglars are right under the chandelier. Then he lets go of the handle, and the iron ring crashes down around them.\n“Your hat’s smoking!” Razzy calls back to the ferret as he races up the stairs.\n“Forget the treasure!” yells the weasel. “Get that kitten!”",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_chandelier",
+        "ferret_post_chandelier"
+      ],
+      "items": [
+        "burglars_sack",
+        "silver_ship",
+        "hall_chandelier"
+      ],
+      "imageDescription": "The burglars sit tangled in the fallen chandelier’s chains, with a wisp of smoke above the ferret’s cap and wax on the weasel’s glasses. The silver ship is intact. Across the hall, Razzy is already running up the stairs.",
+      "choices": [
+        {
+          "text": "Find somewhere to hide.",
+          "target": "round_the_landing"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/down_it_comes-v5.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/down_it_comes-v5.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Fresh diagonal view from beside the winch. In the RIGHT foreground BOTH thieves are sitting INSIDE the enormous candle hoop which fell around them and lies flat on the flagstones, slack chain entangled across their laps, unlit candles, thistle pennants. The white weasel has yellow wax on his glasses, pointing angrily across hall. The ferret sits stunned, ordinary dark button-shaped felt eyes, with a single wisp of smoke curling up from the singed hole in his cap. Their open patched tan sack has spilled gold coins next to a little silver boat with two intact sails. FAR AWAY across empty floor the little kitten is already several steps up the teal staircase on the far LEFT, running up and calling back over his shoulder. The oak double doors are shut. Stone wall, full gallery curving into the banister, soft pools of warm light. Blue frosted windows.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. One scorched hole in front of his cap. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. Yellow candle wax on the opposite spectacle rim and cheek. 4) Palm-sized silver ship, exactly two fine stitched sails and one mast 5) Same night interior, blue glass, stairs on left, three gold thistle banners above plain double oak doors with black straps and ring handles, brass-lit winch on the opposite pillar. Keep the soft natural lighting and clear floor space.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "round_the_landing": {
+      "title": "The Equipment Cupboard",
+      "text": "Razzy dives into the equipment cupboard just in time. Two pairs of feet thunder past.\n“Check the bedrooms!” the weasel calls.\nRazzy holds his breath and listens. He can feel a sneeze coming on. Oh, please, not now!",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "practice_dummy",
+        "rope_snare"
+      ],
+      "imageDescription": "Inside the equipment cupboard, a strand of straw from the wheeled dummy tickles Razzy’s nose. He tries to hold back a sneeze. A coil of tan rope lies beside the cart.",
+      "choices": [
+        {
+          "text": "Listen for the burglars.",
+          "target": "the_last_lesson"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/round_the_landing-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/round_the_landing-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Intimate close photograph INSIDE a cramped wooden equipment cupboard. In a thin beam of warm light from a crack in the cupboard door, one long wisp of straw extending from the straw dummy’s stubby arm brushes against Razzy's tiny pink nose. The kitten scrunches up his closed eyes, ears twitching, a cream paw pressed against his muzzle trying desperately to hold back a sneeze. The straw dummy is packed right beside him on his left, its little wooden wheeled platform at his feet with its towing handle folded down. A loosely coiled rope with a red-bound end on the shelf beside them. The view stays entirely inside the cupboard, wood backing, shadowy shelves with folded blankets, an intimate moment alone with the kitten.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A kitten-height featureless straw practice dummy with brown vest, stub arms, squat four-wheeled flat wooden base and hinged towing handle 3) Tan twisted cord with dark red end bindings, material only, pose as described\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_last_lesson": {
+      "title": "Back at the Stairs",
+      "text": "By the time the footsteps fade, the tickle’s gone. Razzy rolls the practice dummy to the stairs and sets a snare just like the one in class. He ties one end to the banister.\n“There he is!” shouts the ferret.\nRazzy grips the loose end. Can he pull hard enough to catch them both?",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_chandelier",
+        "ferret_post_chandelier"
+      ],
+      "items": [
+        "practice_dummy",
+        "rope_snare"
+      ],
+      "imageDescription": "Razzy grips the loose end of the snare beside the wheeled dummy on the landing. The other end is tied to the post. The burglars run toward the loop but haven’t stepped inside yet.",
+      "choices": [
+        {
+          "text": "Ride the dummy down the stairs.",
+          "target": "one_good_pull"
+        },
+        {
+          "text": "Brace both feet against the wall and pull.",
+          "target": "tug_of_war"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_last_lesson-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_last_lesson-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Wide shot of the landing before a trap is sprung. Viewed from just above the first step looking along the flat teal runner. At the near left a ball-topped banister post has a tan cord knotted to it. A SINGLE LARGE OVAL LOOP lies flat across the center of the otherwise clear floor. At near right Razzy holds the free red-tipped end, poised beside the straw dummy on its little wheeled cart at the very top step. Beyond the loop at the other end of the runner, both burglars are charging out of a dormitory corridor toward the kitten, still a stride away from the loop. Close off the background with warm lamplit stone walls, a dark teal thistle banner, an arched doorway and a window with dark blue frosted panes.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. One scorched hole in front of his cap. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. Yellow candle wax on the opposite spectacle rim and cheek. 4) A kitten-height featureless straw practice dummy with brown vest, stub arms, squat four-wheeled flat wooden base and hinged towing handle 5) Landing environment only. Stairs coming out toward camera. Dark teal runner, amber sconces, wide wooden banister with ball post on left.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "tug_of_war": {
+      "title": "Tug of War",
+      "text": "Razzy braces his feet against the wall and pulls with all his might. He’s sure he’s caught them until the burglars grab the rope and pull back.\nRazzy tries to dig his claws into the carpet, but he can’t reach it anymore.",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_chandelier",
+        "ferret_post_chandelier"
+      ],
+      "items": [
+        "rope_snare",
+        "practice_dummy"
+      ],
+      "imageDescription": "The thieves lean back, hauling the rope at chest height. Razzy’s paws are clear of the carpet. The dummy is still parked at the edge of the landing.",
+      "choices": [
+        {
+          "text": "Try again.",
+          "target": "the_last_lesson"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/tug_of_war-v4.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/tug_of_war-v4.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Tug of war, a side-on photograph with THREE puppets, all in profile. On the left the two crooks lean back side-by-side, each gripping the same tan rope at chest height in front of them. On the right, one small kitten grips the red-tipped end for dear life. His body has just been lifted a few inches clear of the floor, both hind feet dangling, a shadow beneath them. He looks down in alarm. The straight taut rope between the two sides is horizontal. Its slack left end leads back to a knot on the ball-topped post. Along the very bottom right edge of the picture part of the stationary straw dummy on its wheeled cart stands at the head of the stairs. Keep the background simple, warm light, bare moonlit window and teal carpet.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. One scorched hole in front of his cap. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. Yellow candle wax on the opposite spectacle rim and cheek. 4) A kitten-height featureless straw practice dummy with brown vest, stub arms, squat four-wheeled flat wooden base and hinged towing handle 5) The upstairs landing with stairs descending toward camera. Knot on the left post and blue night windows on the right.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "one_good_pull": {
+      "title": "Over the Banister",
+      "text": "Razzy climbs onto the dummy and waits until both burglars step inside the loop. Then he kicks off!\nAs the wheels hit the first step, the rope pulls tight around four ankles and the burglars tip over the banister. Razzy lets go of his end. Will his knot hold?\n“Get me down!” wails the ferret.",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "weasel_post_chandelier",
+        "ferret_post_chandelier"
+      ],
+      "items": [
+        "practice_dummy",
+        "rope_snare"
+      ],
+      "imageDescription": "Razzy pulls the rope with both paws as he rides the wheeled dummy down the stairs. The weasel and ferret tumble headfirst over the banister into the open hall, all four ankles caught in the same loop anchored to the post.",
+      "choices": [
+        {
+          "text": "Look down the stairs.",
+          "target": "the_ride_down"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/one_good_pull-v8.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/one_good_pull-v8.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. New wide action photograph of the instant two burglars topple headfirst OVER the upstairs banister into the open hall. Camera is out in the air on the hall side of the railing, looking back at the landing. On the LEFT, both burglars are now fully visible IN FRONT OF the wooden balusters, from their four bound feet high above the handrail to their terrified faces and flailing paws below it. Their bellies have just rolled over the polished rail, tails flicking up. The weasel in burgundy and the ferret in green tumble side by side towards us, bodies at a steep diagonal, still in motion. Leave space beneath both heads. A single tan rope loop encircles all four ankles together. A short line runs to a prominent knot on the ball-topped post at center. On the RIGHT keep the fantastic original determined kitten leaning back and hauling on the red-tipped end with both front paws while riding astride the straw dummy. Its wheeled board bounces down the first teal carpeted steps, little wisps of straw flying up. Warm stone wall, gold thistle banner and sconce.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A scrappy male black-footed ferret with cream fur, dark eye mask, black paws and feet, a dark-tipped tail and a crooked grin with one small tooth, wearing a floppy rust-red cap, frayed moss-green jacket, mustard shirt, brown trousers and one patched suspender. Small ragged clumps of pale lavender paste cling to the dark fur at his fingertips and between his toes on all four paws. No paw-shaped marks on him. Muddy hems. Pumpkin strands and seeds on his cap and shoulder. One scorched hole in front of his cap. 3) A slender male white weasel with rose-pink eyes, burgundy pupils, scheming eyebrows and a sly smirk, wearing narrow brass spectacles low on his nose, a charcoal flat cap, burgundy long coat, oatmeal shirt and charcoal trousers, with a brass key at his belt. A single pale lavender paste pawprint sits high on his right lapel. The opposite lapel has one lower print with a short drip. Show only the near print in profile. His own white paws are clean. Muddy hems. Pumpkin pulp at his right cheek and cap. Yellow candle wax on the opposite spectacle rim and cheek. 4) A kitten-height featureless straw practice dummy with brown vest, stub arms, squat four-wheeled flat wooden base and hinged towing handle 5) Keep the right half’s action, kitten riding the dummy, angle and warm lighting. On the LEFT show both thieves tumbling on the CAMERA side of the rail so we see their full bodies.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_ride_down": {
+      "title": "The Ride Down",
+      "text": "Every bump throws Razzy a little higher. Halfway down he nearly flies off, and now he’s hanging on by two fistfuls of straw.\nThe front doors are getting awfully close.\n“Somebody open the DOOOOORS!”",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "practice_dummy"
+      ],
+      "imageDescription": "Razzy clutches straw as he bounces down the stairs on the wheeled dummy. The hinged handle trails behind and the closed double doors loom ahead.",
+      "choices": [
+        {
+          "text": "Hang on tight!",
+          "target": "just_outside"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_ride_down-v2.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_ride_down-v2.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Fresh dynamic close action photograph looking steeply DOWN the teal and gold carpeted stairs past the speeding wheeled straw dummy toward the huge shut double oak doors with iron ring handles and black strap hinges. The tiny kitten is bouncing up above and behind the dummy and yelling in panic. His two little front paws, one on each side, clutch great tufts of loose straw from the dummy's shoulders. His hind legs and striped tail stream behind him. Strands of straw fly loose. Show the cart's small wooden T-shaped towing handle trailing behind the board along its left side, folded down, still attached to its hinge. All four little wheels bounce down the steps. Doorway framed by golden thistle banners, arched sandstone, pots of purple flowers and a small green rug with one gold thistle at the threshold. Warm lamplight at night.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A kitten-height featureless straw practice dummy with brown vest, stub arms, squat four-wheeled flat wooden base and hinged towing handle 3) Match these front doors, strap hinges, handles, thistle hangings, rug and stair runner, and the shapes of Razzy and the straw dummy.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "just_outside": {
+      "title": "At the Front Doors",
+      "text": "WHAM!\nFor a moment all Razzy can hear is the rattle of one little wheel going round and round. Then somebody pounds on the other side of the door.\n“Razzy? Razzy, is that you?”\nHe’d know that voice anywhere. “Professor!”",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy"
+      ],
+      "items": [
+        "practice_dummy"
+      ],
+      "imageDescription": "Razzy sits in straw with one paw against the closed doors. The broken dummy, towing handle and loose wheel lie beside him on the green mat.",
+      "choices": [
+        {
+          "text": "Open the doors.",
+          "target": "through_the_front_doors"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/just_outside-v3.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/just_outside-v3.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Fresh photograph after the crash, from very close at floor height. The background is the foot of those same closed oak double doors with horizontal iron straps and a pair of black iron rings well above the kitten. The center seam rises immediately behind him. On the small green and gold thistle rug below, a dishevelled little Razzy sits up, unharmed in a soft pile of straw, hood askew. He has just heard a familiar voice. His ears prick up, eyes wide with dawning relief, one cream paw cupped to the wood. Immediately beside him the dummy in vest lies on its side in straw beside its upturned wagon, T handle flat along the rug, one loose wheel. Quiet warm amber wall light and a few wisps of straw on the kitten’s hood.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) A kitten-height featureless straw practice dummy with brown vest, stub arms, squat four-wheeled flat wooden base and hinged towing handle 3) Match these front doors, strap hinges, handles, thistle hangings, rug and stair runner, and the shapes of Razzy and the straw dummy.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "through_the_front_doors": {
+      "title": "Through the Front Doors",
+      "text": "“You came back!” Razzy buries his face in the professor’s coat. “I thought nobody knew I was missing.”\n“I came as soon as I found out,” says Burrowes. “Are you hurt?”\n“I’m all right,” says Razzy. “I caught the burglars.”",
+      "location": "entrance_hall",
+      "characters": [
+        "razzy",
+        "burrowes",
+        "village_watch",
+        "weasel_post_chandelier",
+        "ferret_post_chandelier"
+      ],
+      "items": [
+        "rope_snare",
+        "practice_dummy",
+        "burglars_sack",
+        "silver_ship",
+        "hall_chandelier"
+      ],
+      "imageDescription": "From behind the bear and terrier, Burrowes kneels to hug Razzy in the straw. Both burglars hang upside down in the same loop from the banister, their caps on the floor. Beside them lie the fallen chandelier, spilled sack, coins and silver ship.",
+      "choices": [
+        {
+          "text": "Show Professor Burrowes what you found.",
+          "target": "the_professors_turn"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/through_the_front_doors-v6.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/through_the_front_doors-v6.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. A fresh wide night photograph inside the double doors. Use the exact framing of the last photo, looking over a single brown bear shoulder at bottom left and a single grey terrier shoulder at bottom right in dark teal. Beyond these blurred edges, just FOUR characters in the hall: the mole professor kneeling at left hugging a relieved plum-hooded kitten in the straw beside the overturned dummy and two FULL BODY upside-down thieves at right. ONE rope around all four ankles suspended from the round gallery post. The two separate bodies hang naturally apart. Their four sleeved arms hang limply beside their inverted heads, two white hands and two dark hands dangling below their ears. Their tails dangle alongside. Both bareheaded, each face inverted with nose ABOVE eyes. Two caps on the floor below. Warm glow. Broken dummy on mat, edge of fallen hoop with coins and little silver boat to the right.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) Professor Burrowes, a short plump dark-brown mole with a broad rosy-brown nose, broad digging paws and pale blunt claws, wearing thick round tortoiseshell spectacles, an ochre waistcoat, oatmeal shirt and rumpled moss-brown jacket. 3) Bareheaded masked ferret with dark feet, green jacket and brown trousers. The singed red cap has fallen to the floor. Pale lavender paste on toes and fingertips. 4) Bareheaded white weasel in burgundy coat, charcoal trousers, glasses with yellow wax on one lens. His flat cap is on the floor. One lavender paste print on each lapel. 5) Composition at the threshold, two out-of-focus shoulders framing the hug. Match the straw spill and rug. Four full-length characters inside.\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "the_professors_turn": {
+      "title": "The Founder’s Room",
+      "text": "While the watchmen take the burglars away, Razzy leads Professor Burrowes down beneath the school.\n“I’ve been looking for this room since I was a pupil here,” the professor whispers. “How did you find it?”\nRazzy grins. He’s been waiting all day for someone to ask him that.",
+      "location": "founders_chamber",
+      "characters": [
+        "razzy",
+        "burrowes"
+      ],
+      "items": [
+        "seekers_compass",
+        "founders_notebook"
+      ],
+      "imageDescription": "Burrowes stands astonished in the doorway of the founder’s chamber. Razzy proudly shows him the room, the little green-rimmed compass in his paw and the notebook tucked under his arm. The shallow excavation in the dirt is still there.",
+      "choices": [
+        {
+          "text": "Go to the dig.",
+          "target": "a_little_bit_of_blue"
+        }
+      ],
+      "image": "data/stories/razzy-the-rogue/the_professors_turn-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/the_professors_turn-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. A quiet return to the exact founder's chamber by lamplight. From inside the lost room, a tiny proud Razzy turns to show his favourite professor what he discovered. His paw holds a palm-sized aged green-rimmed brass compass with red needle, and under his other arm he hugs the small worn green notebook. His wide glowing smile is turned up to Burrowes. The plump mole stands arrested in the stone archway, digging paws at his chest, mouth slightly open with childlike wonder as he looks around the room. The ancient desk, carved compass rose and the shallow patch of freshly dug earth catch the lamp’s golden light. Make the two friends and their faces most important.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) Professor Burrowes, a short plump dark-brown mole with a broad rosy-brown nose, broad digging paws and pale blunt claws, wearing thick round tortoiseshell spectacles, an ochre waistcoat, oatmeal shirt and rumpled moss-brown jacket. 3) Small worn moss-green cloth notebook with embossed compass and russet bookmark 4) Tiny palm-sized brass compass with patinated green rim and red needle 5) Original founder’s chamber with desk, compass relief and arched entrance\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
+    },
+    "a_little_bit_of_blue": {
+      "title": "The Grand Archaeological Dig",
+      "text": "At the dig the next morning, Razzy goes to fetch the shovels.\n“You’re on the digging team today, Razzy,” Professor Burrowes calls. “You get the first turn!”\nRazzy’s barely started brushing away the dirt when he spots a little bit of blue.\n“Professor! I think I’ve found something!”\nBurrowes kneels beside him. “May I help?”",
+      "location": "school_dig",
+      "characters": [
+        "razzy",
+        "burrowes"
+      ],
+      "items": [
+        "seekers_compass"
+      ],
+      "imageDescription": "Razzy, wearing his gold thistle badge, brushes dirt from a piece of blue and white pottery. Burrowes kneels beside him. A mouse and rabbit watch, and the brass compass peeks out of Razzy’s pouch.",
+      "choices": [],
+      "image": "data/stories/razzy-the-rogue/a_little_bit_of_blue-v1.webp",
+      "artPromptFile": "game/data/stories/razzy-the-rogue/_prompts/a_little_bit_of_blue-v1.txt",
+      "LLMImageDescription": "A needle-felted wool diorama photographed like a handmade craft scene. Characters are chibi-style - small, round, simple bodies with oversized heads, cute and hand-shaped, slightly lumpy and imperfect, with visible needle-felting texture and wispy loose wool fibers around the edges. All features are made of felt: eyes are simple small felted dots or flat felt shapes (no glass, no shine, no reflections, no highlights), and mouths and other details are also simple felted shapes. Environments are simple with just a few felted objects. Earthy, muted color palette, warm moody lighting with soft shadows, shallow depth of field so the scene feels like a real physical diorama.\n\nA fresh landscape 3:2 photograph for a children’s adventure book. Last page, soft golden morning in the autumn meadow dig. Intimate low two-shot of Razzy and Professor Burrowes kneeling together in the earth. This time the tiny orange kitten is in charge, wearing his first little golden thistle badge pinned to his plum hood at the shoulder. He holds a small soft archaeologist's brush over a tiny crescent of blue and white decorated pottery barely emerging from the soil, and turns to look up into the professor's face, bursting with pride. A sliver of the little brass compass peeks from his pouch. The professor leans in, paws resting on his knees, smiling and waiting. Two fellow pupils, the young rabbit and the mouse, watch eagerly from behind. Gentle sunshine, canvas shelter softly blurred, rich ochre and russet grasses.\n\nMatch these references in order. 1) Razzy. A tiny orange tabby kitten with cream muzzle and paws, rusty stripes and a long curled striped tail, wearing a muted plum hood with both ears poking through, a short brown jacket, a belt with two sheathed daggers, one pouch and a small coil of rope. 2) Professor Burrowes, a short plump dark-brown mole with a broad rosy-brown nose, broad digging paws and pale blunt claws, wearing thick round tortoiseshell spectacles, an ochre waistcoat, oatmeal shirt and rumpled moss-brown jacket. 3) Tiny palm-sized brass compass with patinated green rim and red needle 4) School dig in an autumn meadow 5) Dig costumes and pottery only\n\nMatch the puppets, adapting faces and poses to the moment. Keep established markings where visible. Clear expressive staging, tactile wool fibers, cinematic light, single full-bleed image without captions or graphic effects."
     }
   }
 }

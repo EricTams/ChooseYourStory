@@ -152,11 +152,11 @@ Current local reader script. The compass can locate a nearby concealed find. Raz
 
 ## After You
 
-> Razzy steps to the left. A snake slips left. He steps to the right. So does the snake. He draws one paw back, very slowly. The snake curls up in the warm spot where it was.
+> Razzy tiptoes past the two snakes curled up by the tunnel. He’s almost at the stairs when he remembers there were three.
 
-> At this rate they’ll be here all night.
+> That’s when he feels a tiny tongue tickle his ankle.
 
-**Illustration** Razzy balancing on three paws. Small snake comfortably occupying his last pawprint.
+**Illustration** Razzy sprints away from the stairs, looking back in alarm at one small olive-green snake on his heels. The other two snakes stay curled up by the tunnel.
 
 - Try again. → `why_snakes`
 

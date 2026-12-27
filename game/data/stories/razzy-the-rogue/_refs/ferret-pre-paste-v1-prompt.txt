@@ -1,0 +1,4 @@
+Make a very precise localized edit of the supplied character reference photo. The single image is the edit target. Remove the small brown sack and its drawstring from the dark paw at image left. Reconstruct only the obscured part of that paw as a relaxed empty dark paw and the bit of baggy trouser leg and background behind the sack. Maintain the exact same pose, placement of both arms, visible paws, dark feet, tail, face, single little tooth, crooked grin, mask, proportions, frayed clothing, cap, stitches, individual fuzzy wool fibers and warm seamless tan backdrop. The character is clean, hands empty. All four paws are naturally very dark brown. No marks or smudges. Keep the original 3:2 landscape full-body framing and light, no text. Preserve everything else exactly.
+
+References in order
+ferret-v2-scrappy.png

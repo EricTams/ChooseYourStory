@@ -11,19 +11,9 @@ const LOCAL_DRAFT_PREFIX = 'cyoa-authoring-draft:';
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v');
 const IS_LOCAL_READER = window.location.protocol === 'file:' ||
   ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname);
-const DEVELOPMENT_DRAFTS = { 'razzy-the-rogue': 'data/drafts/razzy-act-three.json' };
 
-async function loadStoryData(slug) {
-  const story = await fetchJSON(`data/stories/${slug}.json`);
-  const draftPath = IS_LOCAL_READER && DEVELOPMENT_DRAFTS[slug];
-  if (!draftPath) return story;
-  const draft = await fetchJSON(draftPath);
-  Object.assign(story.items, draft.items);
-  Object.assign(story.locations, draft.locations);
-  for (const [id, changes] of Object.entries(draft.scenes)) {
-    story.scenes[id] = { ...story.scenes[id], ...changes };
-  }
-  return story;
+function loadStoryData(slug) {
+  return fetchJSON(`data/stories/${slug}.json`);
 }
 
 async function fetchJSON(url) {
@@ -269,6 +259,8 @@ function createReaderHeader() {
 
   const header = document.createElement('header');
   header.className = 'reader-header';
+  const row = document.createElement('div');
+  row.className = 'story-navigation';
   const link = document.createElement('a');
   link.href = '#';
   link.textContent = currentStory.title;
@@ -276,7 +268,15 @@ function createReaderHeader() {
     e.preventDefault();
     goToLibrary();
   });
-  header.appendChild(link);
+  row.appendChild(link);
+
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.className = 'back-to-index';
+  back.textContent = 'Back to index';
+  back.addEventListener('click', goToLibrary);
+  row.appendChild(back);
+  header.appendChild(row);
   return header;
 }
 
@@ -425,7 +425,7 @@ function renderReader() {
   app.appendChild(header);
 
   const container = document.createElement('div');
-  container.className = `scene${isPhoneEditMode ? ' scene-edit-mode' : ''}`;
+  container.className = `scene${isPhoneEditMode ? ' scene-edit-mode' : ' reading-page'}`;
 
   const media = document.createElement('div');
   media.className = 'scene-media';
@@ -465,10 +465,13 @@ function navigateTo(sceneId) {
   window.scrollTo(0, 0);
 }
 
-async function startStory(slug) {
+async function startStory(slug, previewScene) {
   try {
     currentStory = await loadStoryData(slug);
-    currentSceneId = resolveStartScene(currentStory);
+    currentSceneId = previewScene ?? resolveStartScene(currentStory);
+    if (previewScene && !Object.hasOwn(currentStory.scenes, previewScene)) {
+      throw new Error(`Missing preview scene: ${previewScene}`);
+    }
     currentView = 'reader';
     isPhoneEditMode = false;
     if (!currentSceneId) {
@@ -514,6 +517,14 @@ async function loadStoryForPhoneEdit(slug) {
 }
 
 async function goToLibrary() {
+  if (IS_LOCAL_READER && currentView === 'reader') {
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('scene')) {
+      url.searchParams.delete('story');
+      url.searchParams.delete('scene');
+      window.history.replaceState(null, '', url);
+    }
+  }
   if (isPhoneEditMode) {
     collectPhoneEdits();
     saveCurrentStoryToLocal();
@@ -528,6 +539,7 @@ async function goToLibrary() {
   } catch {
     renderLibrary({ stories: [] });
   }
+  window.scrollTo(0, 0);
 }
 
 function esc(str) {
@@ -549,4 +561,16 @@ function toast(message) {
   window.setTimeout(() => toastEl.classList.remove('show'), 1400);
 }
 
-goToLibrary();
+function openReader() {
+  if (IS_LOCAL_READER) {
+    const params = new URL(window.location.href).searchParams;
+    const slug = params.get('story');
+    const scene = params.get('scene');
+    if (scene && slug === 'razzy-the-rogue') {
+      return startStory(slug, scene);
+    }
+  }
+  return goToLibrary();
+}
+
+openReader();

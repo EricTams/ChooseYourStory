@@ -49,6 +49,8 @@ game/data/stories/<slug>/
 
 Location references establish permanent architecture and normal furnishings. Keep scene-specific luggage, laundry carts, trap materials, damage, and mess out of the base view. Add those explicitly in each scene's description. A reusable prop that needs visual continuity gets its own item registry entry and reference; specify its contents and position per scene. Keep earlier dressed location concepts as variants, and point the location registry at the clean base. Fixed classroom apparatus may remain in a normal classroom reference, but specify any later removal or rearrangement.
 
+Frame each scene around its action and emotion. Earlier stains or damage can be hidden by a pose, framing, distance or a later mishap. When the affected area comes back into view, match the established placement and appearance unless the story explains a change. Check against the last clear view of that area on the same branch. Never move a mark or turn a character toward the camera just to display it.
+
 ## Image generation tool
 
 Every image is produced by `scripts/generate-image.mjs`, which calls OpenAI GPT Image 2 (`OPENAI_API_KEY` must be set in the environment):
@@ -109,7 +111,9 @@ Plan the illustration, narrative, and choices together before generating art. A 
 
 Outline the setup, available actions, and every outcome together. Identify who acts, what causes any movement or change, and which established objects make each outcome possible. Story logic can be playful or fantastical, but it must remain consistent with what the reader has been shown.
 
-Each meaningful choice needs a clear consequence before a new challenge begins. A separate result screen can confirm the outcome and give the character time to react. Routine continuation buttons do not require additional result screens. Do not undermine a successful choice merely to demonstrate a character flaw or force the plot forward.
+For a chase, read the pictures in sequence without the text. Can you follow the route and see how the character gets far enough ahead to escape or hide? Keep distances, direction of travel and landmarks consistent. Once the danger is established, the pursuers can stay offscreen. A voice or sound can tell us they’re close while the picture stays with the character we’re worried about.
+
+Each meaningful choice needs a clear consequence before a new challenge begins. Usually the very next illustration should show the payoff. Use a second illustration when the page turn itself adds something, such as a reveal that would spoil a joke if shown too soon. If the reader has to tap again just to see whether an action worked, try combining those screens. Routine continuation buttons do not require additional result screens. Do not undermine a successful choice merely to demonstrate a character flaw or force the plot forward.
 
 ### Make a screen card before writing prose
 
@@ -173,7 +177,7 @@ Check word counts after meaning and pacing. Length targets guide readability; th
      - The story's `artStyle` preamble verbatim.
      - The scene's `locations[location].description` verbatim.
      - If the scene uses reference images, one sentence listing reference order (see **Reference images are unlabeled** above).
-     - For each character and item present in the scene, an explicit reference tie ("Stormy, matching the first reference image —"), then the registry `description` verbatim, then scene-specific action, pose, expression, and visible state.
+     - For each character and item visible in the illustration, an explicit reference tie ("Stormy, matching the first reference image —"), then the registry `description` verbatim, then scene-specific action, pose, expression, and visible state.
      - Layout in natural language ("left foreground", "between them", "in the background").
      - Role disambiguation when two characters could be swapped (who performs the main action, who watches only).
      - Scene-specific lighting and mood.
@@ -183,7 +187,7 @@ Check word counts after meaning and pacing. Length targets guide readability; th
 6. **Generate scene images one scene at a time unless the user asks for a batch.**
    - Write the scene's `LLMImageDescription` to a temp file and run the tool with:
      - `--prompt-file` pointing at it.
-     - `--ref` for every character and item present in the scene that has a `referenceImage` in the registry, in the fixed order above.
+     - `--ref` for every visible character and item that has a `referenceImage` in the registry, in the fixed order above. Omit references for offscreen speakers.
      - `--out game/data/stories/<slug>/<scene_id>.png`.
    - After acceptance: add `"image": "data/stories/<slug>/<scene_id>.png"` to the scene, validate JSON, confirm the file exists.
 
@@ -194,7 +198,7 @@ Check word counts after meaning and pacing. Length targets guide readability; th
 
 Only make a set detail prominent when it supports a choice, a joke, character, or a later payoff. Prefer ordinary floors and a few recognizable landmarks over decorative tracks, elaborate machinery, or complicated routes that must match across many pictures.
 
-For consecutive scenes in one room, edit from the established scene when possible. Preserve the permanent layout while changing the action. Keep the camera stable when that helps comparison; a new angle or closer framing must still show consistent spatial relationships. Compare the setup, retry, and success images together before treating the sequence as finished: equipment height relative to characters, doors and windows, fixed props, and any decision clue must agree. Adjust the pose to fit the equipment; never stretch the set to fit a gag.
+For consecutive scenes in one room, generate fresh illustrations from the character, prop and location references. Use previous scenes to check staging and continuity. Repeated edits to finished illustrations can introduce artifacts. Preserve the permanent layout while changing the action. Keep the camera stable when that helps comparison. Check equipment height relative to characters, doors and windows, fixed props and decision clues across the setup, retry and success images. Adjust the pose to fit the equipment.
 
 Story-specific staging decisions belong in that story’s planning documents, not in this general guide.
 

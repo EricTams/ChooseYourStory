@@ -252,7 +252,7 @@ It’s heading straight for the cellar stairs. An empty hamper stands beside him
 
 Illustration: The goose struggles to hold a sack lifted from the food shelf as the dislodged pumpkin bounces toward the cellar stairs. Razzy turns in alarm, with the empty hamper within reach. Neither choice has happened yet.
 
-[Art](../../game/data/stories/razzy-the-rogue/runaway_pumpkin-v3.webp) · [Prompt](../../game/data/stories/razzy-the-rogue/_prompts/runaway_pumpkin-v3.txt)
+[Art](../../game/data/stories/razzy-the-rogue/runaway_pumpkin-v9.webp) · [Prompt](../../game/data/stories/razzy-the-rogue/_prompts/runaway_pumpkin-v9.txt)
 
 ## F05 — Pumpkin Passenger
 
@@ -281,7 +281,7 @@ The pumpkin rolls into the hamper and stops.
 
 Illustration: The pumpkin sits caught inside the sideways hamper. The cook offers delighted Razzy a bun; more buns wait on the serving lift behind them.
 
-[Art](../../game/data/stories/razzy-the-rogue/an_extra_bun-v2.webp) · [Prompt](../../game/data/stories/razzy-the-rogue/_prompts/an_extra_bun-v2.txt)
+[Art](../../game/data/stories/razzy-the-rogue/an_extra_bun-v6.webp) · [Prompt](../../game/data/stories/razzy-the-rogue/_prompts/an_extra_bun-v6.txt)
 
 ## A11 — The Cook Upstairs
 
@@ -296,7 +296,7 @@ Razzy can make his voice sound as though it’s coming from somewhere else. Perh
 
 Illustration: Razzy stands on a stool beside the empty lower serving-lift hatch, listening and considering his trick. The cook disappears into the pantry.
 
-[Art](../../game/data/stories/razzy-the-rogue/the_cook_upstairs-v1.webp) · [Prompt](../../game/data/stories/razzy-the-rogue/_prompts/the_cook_upstairs-v1.txt)
+[Art](../../game/data/stories/razzy-the-rogue/the_cook_upstairs-v3.webp) · [Prompt](../../game/data/stories/razzy-the-rogue/_prompts/the_cook_upstairs-v3.txt)
 
 ## F06 — The Second Bun
 
